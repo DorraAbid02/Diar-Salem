@@ -3,16 +3,19 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
-    <meta name="description" content="Diar Salem – Villas de luxe avec piscine privée à Djerba, Tunisie. Location de villas méditerranéennes.">
+    <meta name="description" content="Diar Salem – Villas de luxe avec piscine privée à Mezraia, Djerba, Tunisie. Location de villas méditerranéennes.">
     <meta name="theme-color" content="#162026">
     <meta name="apple-mobile-web-app-capable" content="yes">
     <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
-    <title>Diar Salem – Villas de Luxe à Djerba</title>
+    <title>Diar Salem – Villas de Luxe à Mezraia, Djerba</title>
 
-    <!-- Google Fonts: Cormorant Garamond, Plus Jakarta Sans & Cairo (Arabic) -->
+    <!-- Custom Brand Logo Favicon (Asset 1 Miniature 24x36 Gold Arch, Sunburst & Waves) -->
+    <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 36' fill='none'%3E%3Cdefs%3E%3ClinearGradient id='g' x1='0' y1='0' x2='24' y2='36' gradientUnits='userSpaceOnUse'%3E%3Cstop offset='0%25' stop-color='%23EAD492'/%3E%3Cstop offset='50%25' stop-color='%23C89D4C'/%3E%3Cstop offset='100%25' stop-color='%23A6792B'/%3E%3C/linearGradient%3E%3CclipPath id='a'%3E%3Cpath d='M3 34V13a9 9 0 0 1 18 0v21H3Z'/%3E%3C/clipPath%3E%3C/defs%3E%3Cg stroke='url(%23g)' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M1.2 34V13a10.8 10.8 0 0 1 21.6 0v21' stroke-width='0.7'/%3E%3Ccircle cx='12' cy='12.2' r='2.3' stroke-width='1.05'/%3E%3Ccircle cx='12' cy='12.2' r='1.15' stroke-width='0.75'/%3E%3Cg stroke-width='0.65'%3E%3Cline x1='12' y1='8.7' x2='12' y2='7.3'/%3E%3Cline x1='12' y1='15.7' x2='12' y2='17.1'/%3E%3Cline x1='8.5' y1='12.2' x2='7.1' y2='12.2'/%3E%3Cline x1='15.5' y1='12.2' x2='16.9' y2='12.2'/%3E%3Cline x1='9.5' y1='9.7' x2='8.5' y2='8.7'/%3E%3Cline x1='14.5' y1='14.7' x2='15.5' y2='15.7'/%3E%3Cline x1='14.5' y1='9.7' x2='15.5' y2='8.7'/%3E%3Cline x1='9.5' y1='14.7' x2='8.5' y2='15.7'/%3E%3C/g%3E%3Cg clip-path='url(%23a)' stroke-width='1.05'%3E%3Cpath d='M2 24.5C5 25.6 7.5 23.6 9.8 22.3C11.8 21.2 13.6 21.8 15.6 23.5C17.6 25.1 19.6 24.7 22 22.6'/%3E%3Cpath d='M2 27.4C5.2 27.3 7.6 25.8 9.8 24.7C11.8 23.8 13.8 24.4 15.8 26.1C17.8 27.6 19.8 27.2 22 25.2'/%3E%3Cpath d='M2 30.2C5.2 28.8 8.2 29.4 11 31.8C12 32.8 12.8 33.6 13.4 34.4'/%3E%3Cpath d='M2 32.7C4.4 31.6 6.8 32 9 34.4'/%3E%3Cpath d='M10.4 31C12.8 33 15.6 33.4 18.2 31.8C19.8 30.8 21 30.3 22 30.8'/%3E%3C/g%3E%3Cpath d='M3 34V13a9 9 0 0 1 18 0v21H3Z' stroke-width='1.15'/%3E%3C/g%3E%3C/svg%3E">
+
+    <!-- Google Fonts: Cinzel (Asset 2 Wordmark), Cormorant Garamond, Plus Jakarta Sans & Cairo -->
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;500;600;700&family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,400;1,600&family=Plus+Jakarta+Sans:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;500;600;700&family=Cinzel:wght@500;600;700&family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,400;1,600&family=Plus+Jakarta+Sans:wght@300;400;500;600;700&display=swap" rel="stylesheet">
 
     <!-- Font Awesome 6.5.1 -->
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
@@ -56,6 +59,22 @@
         [lang="ar"] h1, [lang="ar"] h2, [lang="ar"] h3, [lang="ar"] h4,
         [lang="ar"] p, [lang="ar"] a, [lang="ar"] button, [lang="ar"] span, [lang="ar"] input, [lang="ar"] select {
             font-family: 'Cairo', 'Plus Jakarta Sans', sans-serif;
+        }
+        [lang="ar"] .italic {
+            font-style: normal;
+        }
+        /* Asset 2 Gold Wordmark vs Arabic Brand Switch */
+        .brand-ar-text { display: none; }
+        [lang="ar"] .brand-wordmark-svg { display: none; }
+        [lang="ar"] .brand-ar-text {
+            display: inline-flex;
+            flex-direction: column;
+            align-items: center;
+            line-height: 1.05;
+            background: linear-gradient(135deg, #E8D18E 0%, #C69B48 52%, #A6792B 100%);
+            -webkit-background-clip: text;
+            background-clip: text;
+            color: transparent;
         }
 
         /* Adaptive Top App Bar — Deep Frosted Mediterranean Cypress */
@@ -234,7 +253,16 @@
             width: 100%;
             max-width: 100%;
             min-width: 0;
+            min-height: 44px;
             box-sizing: border-box;
+        }
+        button, a, label, [role="button"] {
+            touch-action: manipulation;
+        }
+        @media (max-width: 767px) {
+            input, select, textarea {
+                font-size: 16px !important;
+            }
         }
         input[type="date"]::-webkit-date-and-time-value {
             text-align: left;
@@ -266,30 +294,148 @@
             -ms-overflow-style: none;
             scrollbar-width: none;
         }
-
-        /* Safe Area Support for Floating & Modal Controls on iOS */
         #backToTop {
-            bottom: calc(1.25rem + env(safe-area-inset-bottom));
-        }
-        #lightbox {
-            padding-top: calc(1rem + env(safe-area-inset-top));
-            padding-bottom: calc(1rem + env(safe-area-inset-bottom));
+            bottom: calc(1rem + env(safe-area-inset-bottom));
         }
     </style>
 </head>
 <body class="bg-limestone text-ink font-sans antialiased selection:bg-terracotta selection:text-white">
+
+    <!-- Reusable Brand Assets: Asset 1 (Large & 24x36 Miniature) + Asset 2 (DIAR SALEM / DJERBA) -->
+    <svg xmlns="http://www.w3.org/2000/svg" width="0" height="0" style="position:absolute;width:0;height:0;overflow:hidden;pointer-events:none;" aria-hidden="true">
+        <defs>
+            <linearGradient id="dsGoldGrad" gradientUnits="userSpaceOnUse" x1="0" y1="0" x2="100" y2="136">
+                <stop offset="0%" stop-color="#EAD492" />
+                <stop offset="48%" stop-color="#C89D4C" />
+                <stop offset="100%" stop-color="#A6792B" />
+            </linearGradient>
+            <linearGradient id="dsGoldGradMini" gradientUnits="userSpaceOnUse" x1="0" y1="0" x2="24" y2="36">
+                <stop offset="0%" stop-color="#EAD492" />
+                <stop offset="48%" stop-color="#C89D4C" />
+                <stop offset="100%" stop-color="#A6792B" />
+            </linearGradient>
+            <linearGradient id="dsGoldTextGrad" gradientUnits="userSpaceOnUse" x1="15" y1="0" x2="225" y2="0">
+                <stop offset="0%" stop-color="#B88B3A" />
+                <stop offset="45%" stop-color="#E7CE8A" />
+                <stop offset="75%" stop-color="#C69A47" />
+                <stop offset="100%" stop-color="#E2C77E" />
+            </linearGradient>
+            <linearGradient id="dsGoldTextNavGrad" gradientUnits="userSpaceOnUse" x1="5" y1="0" x2="175" y2="0">
+                <stop offset="0%" stop-color="#B88B3A" />
+                <stop offset="45%" stop-color="#E7CE8A" />
+                <stop offset="75%" stop-color="#C69A47" />
+                <stop offset="100%" stop-color="#E2C77E" />
+            </linearGradient>
+            <clipPath id="dsArchClip">
+                <path d="M10 130V52a40 40 0 0 1 80 0v78H10Z" />
+            </clipPath>
+            <clipPath id="dsArchClipMini">
+                <path d="M3 34V13a9 9 0 0 1 18 0v21H3Z" />
+            </clipPath>
+
+            <!-- Asset 1: Full Scale-Optimized Icon -->
+            <symbol id="ds-logo-mark" viewBox="0 0 100 136">
+                <g fill="none" stroke="url(#dsGoldGrad)" stroke-linecap="round" stroke-linejoin="round">
+                    <path d="M4 130V52a46 46 0 0 1 92 0v78" stroke-width="1.6" />
+                    <path d="M15 92V52a35 35 0 0 1 70 0v40" stroke-width="1.4" />
+                    <circle cx="50" cy="48" r="8.5" stroke-width="2.6" />
+                    <circle cx="50" cy="48" r="4.8" stroke-width="2" />
+                    <g stroke-width="1.5">
+                        <line x1="50" y1="35.5" x2="50" y2="30" />
+                        <line x1="50" y1="60.5" x2="50" y2="66" />
+                        <line x1="37.5" y1="48" x2="32" y2="48" />
+                        <line x1="62.5" y1="48" x2="68" y2="48" />
+                        <line x1="41.2" y1="39.2" x2="37.3" y2="35.3" />
+                        <line x1="58.8" y1="56.8" x2="62.7" y2="60.7" />
+                        <line x1="58.8" y1="39.2" x2="62.7" y2="35.3" />
+                        <line x1="41.2" y1="56.8" x2="37.3" y2="60.7" />
+                        <line x1="43.8" y1="37.2" x2="41.8" y2="33.7" />
+                        <line x1="56.2" y1="58.8" x2="58.2" y2="62.3" />
+                        <line x1="39.2" y1="41.8" x2="35.7" y2="39.8" />
+                        <line x1="60.8" y1="54.2" x2="64.3" y2="56.2" />
+                        <line x1="56.2" y1="37.2" x2="58.2" y2="33.7" />
+                        <line x1="43.8" y1="58.8" x2="41.8" y2="62.3" />
+                        <line x1="60.8" y1="41.8" x2="64.3" y2="39.8" />
+                        <line x1="39.2" y1="54.2" x2="35.7" y2="56.2" />
+                    </g>
+                    <g clip-path="url(#dsArchClip)" stroke-width="2.7">
+                        <path d="M8 94 C19 98, 28 92, 37 86 C45 81, 52 83, 60 90 C68 97, 76 96, 85 88 C88 86, 91 85, 93 85" />
+                        <path d="M8 103 C19 103, 28 98, 37 93 C45 89, 52 91, 60 98 C68 105, 76 104, 86 95 C89 93, 91 92, 93 92" />
+                        <path d="M8 110 C18 107, 28 105, 38 101 C46 98, 53 100, 61 107 C69 114, 77 113, 86 104 C89 101, 91 100, 93 100" />
+                        <path d="M32 108 C41 104, 50 107, 58 115 C66 121, 75 120, 86 113 C89 111, 91 110, 93 110" />
+                        <path d="M8 115 C20 110, 31 112, 41 121 C45 125, 48 128, 51 131" />
+                        <path d="M8 121 C18 117, 27 119, 35 126 C38 128, 40 130, 42 131" />
+                        <path d="M8 127 C15 124, 22 126, 28 131" />
+                        <path d="M39 119 C48 127, 58 130, 68 125 C76 121, 82 116, 89 118 C91 119, 92 120, 93 121" />
+                        <path d="M65 131 C73 128, 81 123, 88 123 C90 123, 92 124, 93 125" />
+                    </g>
+                    <path d="M10 130V52a40 40 0 0 1 80 0v78H10Z" stroke-width="2.9" />
+                </g>
+            </symbol>
+
+            <!-- Asset 1: Miniature Scale-Optimized Icon (24x36 px) for Navbars, Drawer & Footer -->
+            <symbol id="ds-logo-mark-mini" viewBox="0 0 24 36">
+                <g fill="none" stroke="url(#dsGoldGradMini)" stroke-linecap="round" stroke-linejoin="round">
+                    <path d="M1.2 34V13a10.8 10.8 0 0 1 21.6 0v21" stroke-width="0.65" />
+                    <path d="M4.5 23V13a7.5 7.5 0 0 1 15 0v10" stroke-width="0.55" />
+                    <circle cx="12" cy="12.2" r="2.2" stroke-width="0.95" />
+                    <circle cx="12" cy="12.2" r="1.1" stroke-width="0.7" />
+                    <g stroke-width="0.6">
+                        <line x1="12" y1="8.8" x2="12" y2="7.4" />
+                        <line x1="12" y1="15.6" x2="12" y2="17" />
+                        <line x1="8.6" y1="12.2" x2="7.2" y2="12.2" />
+                        <line x1="15.4" y1="12.2" x2="16.8" y2="12.2" />
+                        <line x1="9.6" y1="9.8" x2="8.6" y2="8.8" />
+                        <line x1="14.4" y1="14.6" x2="15.4" y2="15.6" />
+                        <line x1="14.4" y1="9.8" x2="15.4" y2="8.8" />
+                        <line x1="9.6" y1="14.6" x2="8.6" y2="15.6" />
+                        <line x1="10.4" y1="9.1" x2="9.8" y2="8" />
+                        <line x1="13.6" y1="15.3" x2="14.2" y2="16.4" />
+                        <line x1="13.6" y1="9.1" x2="14.2" y2="8" />
+                        <line x1="10.4" y1="15.3" x2="9.8" y2="16.4" />
+                    </g>
+                    <g clip-path="url(#dsArchClipMini)" stroke-width="0.95">
+                        <path d="M2 24.4 C5 25.5, 7.5 23.6, 9.8 22.3 C11.8 21.2, 13.6 21.8, 15.6 23.5 C17.6 25.1, 19.6 24.7, 22 22.6" />
+                        <path d="M2 27.3 C5.2 27.2, 7.6 25.7, 9.8 24.6 C11.8 23.7, 13.8 24.3, 15.8 26 C17.8 27.5, 19.8 27.1, 22 25.1" />
+                        <path d="M2 30.1 C5.2 28.7, 8.2 29.3, 11 31.8 C12 32.8, 12.8 33.6, 13.4 34.4" />
+                        <path d="M2 32.7 C4.4 31.6, 6.8 32, 9 34.4" />
+                        <path d="M10.4 31 C12.8 33, 15.6 33.4, 18.2 31.8 C19.8 30.8, 21 30.3, 22 30.8" />
+                    </g>
+                    <path d="M3 34V13a9 9 0 0 1 18 0v21H3Z" stroke-width="1.05" />
+                </g>
+            </symbol>
+
+            <!-- Asset 2: Stacked Gold DIAR SALEM / DJERBA Wordmark (Hero & Large Displays) -->
+            <symbol id="ds-logo-wordmark" viewBox="0 0 240 54">
+                <text x="120" y="27" text-anchor="middle" fill="url(#dsGoldTextGrad)" font-family="'Cinzel', 'Cormorant Garamond', Georgia, serif" font-size="27" font-weight="600" letter-spacing="2.6">DIAR SALEM</text>
+                <text x="120" y="47" text-anchor="middle" fill="url(#dsGoldTextGrad)" font-family="'Cinzel', 'Cormorant Garamond', Georgia, serif" font-size="14" font-weight="500" letter-spacing="3.8">DJERBA</text>
+            </symbol>
+
+            <!-- Asset 2: Compact Stacked Gold DIAR SALEM / DJERBA Wordmark (Navbar, Drawer & Footer) -->
+            <symbol id="ds-logo-wordmark-nav" viewBox="0 0 180 40">
+                <text x="90" y="19" text-anchor="middle" fill="url(#dsGoldTextNavGrad)" font-family="'Cinzel', 'Cormorant Garamond', Georgia, serif" font-size="20" font-weight="600" letter-spacing="2.1">DIAR SALEM</text>
+                <text x="90" y="34" text-anchor="middle" fill="url(#dsGoldTextNavGrad)" font-family="'Cinzel', 'Cormorant Garamond', Georgia, serif" font-size="10.5" font-weight="500" letter-spacing="3.2">DJERBA</text>
+            </symbol>
+        </defs>
+    </svg>
 
     <!-- Top Scroll Sentinel for Reliable Navbar State Detection -->
     <div id="navSentinel" class="absolute top-0 left-0 w-full h-10 pointer-events-none" aria-hidden="true"></div>
 
     <!-- ==================== 1. FLOATING NAVBAR ==================== -->
     <header id="navbar" class="fixed top-0 inset-x-0 z-50">
-        <div class="max-w-7xl mx-auto px-4 sm:px-8 h-16 sm:h-20 flex items-center justify-between gap-2">
-            <!-- Brand Logo -->
-            <a href="#hero" class="flex items-center gap-2 sm:gap-2.5 group shrink-0">
-                <span class="w-8 h-8 rounded-full border border-terracotta/70 flex items-center justify-center text-terracotta text-xs font-serif font-semibold group-hover:bg-terracotta group-hover:text-white transition-colors">DS</span>
-                <span class="nav-brand-text font-serif text-xl sm:text-3xl font-semibold tracking-wide whitespace-nowrap">
-                    Diar <span class="text-terracotta italic">Salem</span>
+        <div class="max-w-7xl mx-auto px-3 sm:px-8 h-16 sm:h-20 flex items-center justify-between gap-2">
+            <!-- Brand Logo (Asset 1 Miniature 24x36 + Asset 2 DIAR SALEM / DJERBA) -->
+            <a href="#hero" class="flex items-center gap-2 sm:gap-2.5 group min-w-0 shrink" aria-label="Diar Salem Djerba">
+                <svg class="w-6 h-9 sm:w-7 sm:h-[42px] group-hover:scale-105 transition-transform shrink-0" aria-hidden="true">
+                    <use href="#ds-logo-mark-mini"></use>
+                </svg>
+                <svg class="brand-wordmark-svg h-8 sm:h-10 w-[124px] sm:w-[158px] shrink-0" preserveAspectRatio="xMinYMid meet" aria-hidden="true">
+                    <use href="#ds-logo-wordmark-nav"></use>
+                </svg>
+                <span class="brand-ar-text">
+                    <span class="text-base sm:text-xl font-bold whitespace-nowrap" data-i18n="brand_full">ديار سالم</span>
+                    <span class="text-[9px] sm:text-[10px] font-semibold tracking-wider opacity-90" data-i18n="brand_sub_ar">جربة</span>
                 </span>
             </a>
 
@@ -300,15 +446,15 @@
                 <a href="#gallery" class="nav-link text-sm font-medium" data-i18n="nav_gallery">Galerie</a>
                 <a href="#features" class="nav-link text-sm font-medium" data-i18n="nav_features">Équipements</a>
                 <a href="#location" class="nav-link text-sm font-medium" data-i18n="nav_location">Localisation</a>
-                <a href="#contact" class="nav-link text-sm font-medium" data-i18n="nav_contact">Contact</a>
+                <a href="#contact" class="nav-link text-sm font-medium" data-i18n="nav_contact">Réserver</a>
             </nav>
 
             <!-- Right Controls: Language Switcher & Architectural Burger Button -->
-            <div class="flex items-center gap-2 sm:gap-3 shrink-0">
+            <div class="flex items-center gap-1.5 sm:gap-3 shrink-0">
                 <div class="lang-pill flex items-center backdrop-blur-md border rounded-full p-0.5 sm:p-1" role="group" aria-label="Langue">
-                    <button type="button" class="lang-btn active px-2.5 sm:px-3 py-1 rounded-full text-[11px] sm:text-xs font-semibold transition-all cursor-pointer" data-lang="fr">FR</button>
-                    <button type="button" class="lang-btn px-2.5 sm:px-3 py-1 rounded-full text-[11px] sm:text-xs font-semibold transition-all cursor-pointer" data-lang="en">EN</button>
-                    <button type="button" class="lang-btn px-2.5 sm:px-3 py-1 rounded-full text-[11px] sm:text-xs font-semibold transition-all cursor-pointer" data-lang="ar">عربي</button>
+                    <button type="button" class="lang-btn active px-2 sm:px-3 py-1 rounded-full text-[11px] sm:text-xs font-semibold transition-all cursor-pointer" data-lang="fr">FR</button>
+                    <button type="button" class="lang-btn px-2 sm:px-3 py-1 rounded-full text-[11px] sm:text-xs font-semibold transition-all cursor-pointer" data-lang="en">EN</button>
+                    <button type="button" class="lang-btn px-2 sm:px-3 py-1 rounded-full text-[11px] sm:text-xs font-semibold transition-all cursor-pointer" data-lang="ar">عربي</button>
                 </div>
 
                 <button id="menuToggle" type="button" class="mobile-menu-btn lg:hidden w-10 h-10 sm:w-11 sm:h-11 rounded-full border backdrop-blur-md flex items-center justify-center cursor-pointer active:scale-95 transition-transform" aria-label="Ouvrir le menu" aria-expanded="false" aria-controls="mobileDrawer">
@@ -332,11 +478,16 @@
             <!-- Top Header -->
             <div class="px-5 pt-4 pb-4 border-b border-sandDeep/80 flex items-center justify-between">
                 <a href="#hero" class="mobile-link flex items-center gap-2.5">
-                    <span class="w-8 h-8 rounded-full bg-terracotta/12 border border-terracotta/40 flex items-center justify-center text-terracotta text-xs font-serif font-semibold">DS</span>
-                    <div>
-                        <span class="block font-serif text-xl font-semibold leading-none text-cypress">Diar <span class="text-terracotta italic">Salem</span></span>
-                        <span class="block text-[10px] uppercase tracking-[0.2em] text-muted mt-0.5" data-i18n="hero_badge">Djerba, Tunisie</span>
-                    </div>
+                    <svg class="w-6 h-9 shrink-0" aria-hidden="true">
+                        <use href="#ds-logo-mark-mini"></use>
+                    </svg>
+                    <svg class="brand-wordmark-svg h-8 w-[124px]" preserveAspectRatio="xMinYMid meet" aria-hidden="true">
+                        <use href="#ds-logo-wordmark-nav"></use>
+                    </svg>
+                    <span class="brand-ar-text">
+                        <span class="text-lg font-bold leading-none" data-i18n="brand_full">ديار سالم</span>
+                        <span class="text-[10px] font-semibold mt-0.5" data-i18n="brand_sub_ar">جربة</span>
+                    </span>
                 </a>
 
                 <button id="drawerClose" type="button" aria-label="Fermer le menu" class="w-9 h-9 rounded-full bg-sand hover:bg-sandDeep border border-sandDeep text-cypress flex items-center justify-center transition-colors cursor-pointer active:scale-95">
@@ -406,9 +557,9 @@
                         <a href="#contact" class="mobile-link group flex items-center justify-between px-3 py-2.5 rounded-xl text-cypress hover:bg-sand/80 hover:text-terracotta transition-colors">
                             <span class="flex items-center gap-3.5">
                                 <span class="w-9 h-9 rounded-xl bg-sand border border-sandDeep/80 text-terracotta group-hover:bg-terracotta group-hover:text-white group-hover:border-terracotta flex items-center justify-center text-sm transition-colors">
-                                    <i class="fas fa-envelope"></i>
+                                    <i class="fas fa-calendar-check"></i>
                                 </span>
-                                <span class="text-[15px] font-medium" data-i18n="nav_contact">Contact</span>
+                                <span class="text-[15px] font-medium" data-i18n="nav_contact">Réserver</span>
                             </span>
                             <i class="fas fa-chevron-right rtl:rotate-180 text-[11px] text-muted/50 group-hover:text-terracotta group-hover:translate-x-0.5 rtl:group-hover:-translate-x-0.5 transition-all"></i>
                         </a>
@@ -432,18 +583,22 @@
                     <i class="fab fa-whatsapp text-sm"></i>
                     <span data-i18n="drawer_cta">Réserver votre séjour</span>
                 </a>
-                <div class="grid grid-cols-3 gap-2">
+                <div class="grid grid-cols-2 gap-2">
                     <a href="https://wa.me/216XXXXXXXX" target="_blank" rel="noopener" class="h-9 rounded-lg bg-limestone border border-sandDeep text-cypress hover:border-terracotta hover:text-terracotta flex items-center justify-center gap-1.5 text-[11px] font-semibold transition-colors">
                         <i class="fab fa-whatsapp text-[#25D366]"></i>
                         <span>WhatsApp</span>
                     </a>
-                    <a href="mailto:contact@diarsalem.com" class="h-9 rounded-lg bg-limestone border border-sandDeep text-cypress hover:border-terracotta hover:text-terracotta flex items-center justify-center gap-1.5 text-[11px] font-semibold transition-colors">
+                    <a href="https://instagram.com/Diar_Salem_Djerba" target="_blank" rel="noopener" class="h-9 rounded-lg bg-limestone border border-sandDeep text-cypress hover:border-terracotta hover:text-terracotta flex items-center justify-center gap-1.5 text-[11px] font-semibold transition-colors">
+                        <i class="fab fa-instagram text-[#E1306C]"></i>
+                        <span>Instagram</span>
+                    </a>
+                    <a href="mailto:diarsalemdjerba@gmail.com" class="h-9 rounded-lg bg-limestone border border-sandDeep text-cypress hover:border-terracotta hover:text-terracotta flex items-center justify-center gap-1.5 text-[11px] font-semibold transition-colors">
                         <i class="fas fa-envelope text-terracotta"></i>
                         <span>Email</span>
                     </a>
                     <a href="https://m.me/diarsalem" target="_blank" rel="noopener" class="h-9 rounded-lg bg-limestone border border-sandDeep text-cypress hover:border-terracotta hover:text-terracotta flex items-center justify-center gap-1.5 text-[11px] font-semibold transition-colors">
                         <i class="fab fa-facebook-messenger text-[#0084FF]"></i>
-                        <span>Chat</span>
+                        <span>Messenger</span>
                     </a>
                 </div>
             </div>
@@ -455,7 +610,7 @@
         <div class="absolute inset-0 z-0">
             <img
                 src="images/exterior/pool-reflection.jpg"
-                alt="Diar Salem – Piscine privée à Djerba"
+                alt="Diar Salem – Piscine privée à Mezraia, Djerba"
                 class="w-full h-full object-cover object-center scale-105"
             >
             <div class="absolute inset-0 bg-gradient-to-b from-cypress/80 via-cypress/45 to-cypress/90"></div>
@@ -463,18 +618,26 @@
         </div>
 
         <div class="relative z-10 max-w-4xl mx-auto px-5 sm:px-8 text-center">
-            <div class="inline-flex items-center gap-2 px-4 py-1.5 rounded-full bg-white/10 backdrop-blur-md border border-white/20 text-sand text-[11px] sm:text-xs font-semibold uppercase tracking-[0.22em] mb-5 sm:mb-6">
+            <div class="inline-flex items-center gap-2 px-4 py-1.5 rounded-full bg-white/10 backdrop-blur-md border border-white/20 text-sand text-[11px] sm:text-xs font-semibold uppercase tracking-[0.2em] mb-5 sm:mb-6">
                 <i class="fas fa-location-dot text-terracotta"></i>
-                <span data-i18n="hero_badge">Djerba, Tunisie</span>
+                <span data-i18n="hero_badge">Mezraia, Djerba, Tunisie</span>
             </div>
 
             <h1 class="font-serif text-5xl sm:text-7xl lg:text-8xl font-semibold text-white leading-[1.05] tracking-tight mb-4 sm:mb-5">
                 <span data-i18n="hero_title_1">Bienvenue à</span>
-                <span class="block text-sand italic font-normal mt-1">Diar <span class="text-terracotta font-semibold not-italic">Salem</span></span>
+                <span class="block mt-2">
+                    <svg class="brand-wordmark-svg h-16 sm:h-24 lg:h-28 w-[280px] sm:w-[420px] lg:w-[490px] max-w-full mx-auto" aria-label="DIAR SALEM DJERBA">
+                        <use href="#ds-logo-wordmark"></use>
+                    </svg>
+                    <span class="brand-ar-text">
+                        <span class="text-5xl sm:text-7xl font-bold" data-i18n="brand_full">ديار سالم</span>
+                        <span class="text-xl sm:text-3xl font-semibold mt-1 tracking-wider" data-i18n="brand_sub_ar">جربة</span>
+                    </span>
+                </span>
             </h1>
 
             <p class="max-w-2xl mx-auto text-sm sm:text-lg text-white/85 font-light leading-relaxed mb-7 sm:mb-9" data-i18n="hero_desc">
-                Votre résidence de vacances à Djerba. 6 villas de luxe avec piscine privée, au cœur de l'île aux mille charmes.
+                Votre résidence de vacances à Mezraia, Djerba. 6 villas de luxe avec piscine privée, au cœur de l'île aux mille charmes.
             </p>
 
             <div class="flex flex-col sm:flex-row items-center justify-center gap-3 sm:gap-4">
@@ -483,8 +646,8 @@
                     <span data-i18n="hero_cta">Découvrir</span>
                 </a>
                 <a href="#contact" class="w-full sm:w-auto inline-flex items-center justify-center gap-2.5 px-7 py-3.5 rounded-full bg-white/10 hover:bg-white/20 backdrop-blur-md border border-white/30 text-white text-sm font-semibold tracking-wide transition-all hover:-translate-y-0.5">
-                    <i class="fas fa-envelope text-xs"></i>
-                    <span data-i18n="hero_contact">Nous contacter</span>
+                    <i class="fas fa-calendar-check text-xs"></i>
+                    <span data-i18n="hero_contact">Réserver</span>
                 </a>
             </div>
         </div>
@@ -494,53 +657,57 @@
         </a>
     </section>
 
-    <!-- ==================== 2B. 4 HORIZONTAL ROUND MEDALLION HIGHLIGHTS ==================== -->
-    <section id="stats" class="py-10 sm:py-14 bg-limestone border-b border-sandDeep/60">
-        <div class="max-w-6xl mx-auto px-4 sm:px-8">
-            <div class="flex md:grid md:grid-cols-4 gap-4 sm:gap-6 overflow-x-auto no-scrollbar py-2 px-1 snap-x snap-mandatory justify-start md:justify-items-center">
-                <!-- Medallion 1: 6 Private Villas -->
-                <div class="snap-center shrink-0 w-36 h-36 sm:w-44 sm:h-44 rounded-full bg-white border border-sandDeep shadow-card hover:shadow-editorial hover:-translate-y-1 transition-all duration-300 flex flex-col items-center justify-center text-center p-4 relative reveal">
-                    <div class="absolute inset-2 rounded-full border border-dashed border-sandDeep/80 pointer-events-none"></div>
-                    <div class="w-9 h-9 sm:w-10 sm:h-10 rounded-full bg-terracotta/12 text-terracotta flex items-center justify-center font-serif text-xl sm:text-2xl font-bold mb-1.5">6</div>
-                    <h3 class="font-serif text-base sm:text-lg font-semibold text-cypress leading-tight" data-i18n="stat_villas">Villas Privées</h3>
-                    <p class="text-[10px] sm:text-[11px] text-muted mt-0.5 leading-tight" data-i18n="stat_villas_sub">Résidence à Djerba</p>
+    <!-- ==================== 2B. SLEEK SINGLE-LINE HIGHLIGHTS STRIP ==================== -->
+    <section id="stats" class="bg-white border-b border-sandDeep/80">
+        <div class="max-w-7xl mx-auto px-3 sm:px-8">
+            <div class="grid grid-cols-2 lg:grid-cols-4 gap-2.5 lg:gap-0 lg:divide-x rtl:lg:divide-x-reverse divide-sandDeep/70 py-3.5 sm:py-4">
+                <!-- Item 1: 6 Private Villas -->
+                <div class="flex items-center gap-2.5 sm:gap-3 p-2.5 lg:py-1 lg:px-5 rounded-xl lg:rounded-none bg-limestone/80 lg:bg-transparent border border-sandDeep/60 lg:border-0">
+                    <span class="w-9 h-9 rounded-xl bg-terracotta/10 text-terracotta flex items-center justify-center font-serif text-xl font-bold shrink-0">6</span>
+                    <div class="min-w-0">
+                        <h3 class="text-xs sm:text-sm font-semibold text-cypress leading-tight truncate" data-i18n="stat_villas">Villas Privées</h3>
+                        <p class="text-[11px] text-muted truncate" data-i18n="stat_villas_sub">Mezraia, Djerba</p>
+                    </div>
                 </div>
 
-                <!-- Medallion 2: Pre-stay Cleaning -->
-                <div class="snap-center shrink-0 w-36 h-36 sm:w-44 sm:h-44 rounded-full bg-white border border-sandDeep shadow-card hover:shadow-editorial hover:-translate-y-1 transition-all duration-300 flex flex-col items-center justify-center text-center p-4 relative reveal">
-                    <div class="absolute inset-2 rounded-full border border-dashed border-sandDeep/80 pointer-events-none"></div>
-                    <div class="w-9 h-9 sm:w-10 sm:h-10 rounded-full bg-terracotta/12 text-terracotta flex items-center justify-center text-sm sm:text-base mb-1.5">
+                <!-- Item 2: Pre-stay Cleaning -->
+                <div class="flex items-center gap-2.5 sm:gap-3 p-2.5 lg:py-1 lg:px-5 rounded-xl lg:rounded-none bg-limestone/80 lg:bg-transparent border border-sandDeep/60 lg:border-0">
+                    <span class="w-9 h-9 rounded-xl bg-terracotta/10 text-terracotta flex items-center justify-center text-sm shrink-0">
                         <i class="fas fa-hand-sparkles"></i>
+                    </span>
+                    <div class="min-w-0">
+                        <h3 class="text-xs sm:text-sm font-semibold text-cypress leading-tight truncate" data-i18n="stat_clean">Nettoyage Complet</h3>
+                        <p class="text-[11px] text-muted truncate" data-i18n="stat_clean_sub">Avant chaque séjour</p>
                     </div>
-                    <h3 class="font-serif text-base sm:text-lg font-semibold text-cypress leading-tight" data-i18n="stat_clean">Nettoyage Complet</h3>
-                    <p class="text-[10px] sm:text-[11px] text-muted mt-0.5 leading-tight" data-i18n="stat_clean_sub">Avant chaque séjour</p>
                 </div>
 
-                <!-- Medallion 3: Pool & Garden Maintenance -->
-                <div class="snap-center shrink-0 w-36 h-36 sm:w-44 sm:h-44 rounded-full bg-white border border-sandDeep shadow-card hover:shadow-editorial hover:-translate-y-1 transition-all duration-300 flex flex-col items-center justify-center text-center p-4 relative reveal">
-                    <div class="absolute inset-2 rounded-full border border-dashed border-sandDeep/80 pointer-events-none"></div>
-                    <div class="w-9 h-9 sm:w-10 sm:h-10 rounded-full bg-terracotta/12 text-terracotta flex items-center justify-center text-sm sm:text-base mb-1.5">
+                <!-- Item 3: Pool & Garden Maintenance -->
+                <div class="flex items-center gap-2.5 sm:gap-3 p-2.5 lg:py-1 lg:px-5 rounded-xl lg:rounded-none bg-limestone/80 lg:bg-transparent border border-sandDeep/60 lg:border-0">
+                    <span class="w-9 h-9 rounded-xl bg-terracotta/10 text-terracotta flex items-center justify-center text-sm shrink-0">
                         <i class="fas fa-leaf"></i>
+                    </span>
+                    <div class="min-w-0">
+                        <h3 class="text-xs sm:text-sm font-semibold text-cypress leading-tight truncate" data-i18n="stat_maint">Entretien Inclus</h3>
+                        <p class="text-[11px] text-muted truncate" data-i18n="stat_maint_sub">Piscine & jardin</p>
                     </div>
-                    <h3 class="font-serif text-base sm:text-lg font-semibold text-cypress leading-tight" data-i18n="stat_maint">Entretien Inclus</h3>
-                    <p class="text-[10px] sm:text-[11px] text-muted mt-0.5 leading-tight" data-i18n="stat_maint_sub">Piscine & jardin</p>
                 </div>
 
-                <!-- Medallion 4: Rechargeable Wi-Fi -->
-                <div class="snap-center shrink-0 w-36 h-36 sm:w-44 sm:h-44 rounded-full bg-white border border-sandDeep shadow-card hover:shadow-editorial hover:-translate-y-1 transition-all duration-300 flex flex-col items-center justify-center text-center p-4 relative reveal">
-                    <div class="absolute inset-2 rounded-full border border-dashed border-sandDeep/80 pointer-events-none"></div>
-                    <div class="w-9 h-9 sm:w-10 sm:h-10 rounded-full bg-terracotta/12 text-terracotta flex items-center justify-center text-sm sm:text-base mb-1.5">
+                <!-- Item 4: Unlimited Wi-Fi -->
+                <div class="flex items-center gap-2.5 sm:gap-3 p-2.5 lg:py-1 lg:px-5 rounded-xl lg:rounded-none bg-limestone/80 lg:bg-transparent border border-sandDeep/60 lg:border-0">
+                    <span class="w-9 h-9 rounded-xl bg-terracotta/10 text-terracotta flex items-center justify-center text-sm shrink-0">
                         <i class="fas fa-wifi"></i>
+                    </span>
+                    <div class="min-w-0">
+                        <h3 class="text-xs sm:text-sm font-semibold text-cypress leading-tight truncate" data-i18n="stat_wifi">Wi-Fi Illimité</h3>
+                        <p class="text-[11px] text-muted truncate" data-i18n="stat_wifi_sub">Connexion haut débit incluse</p>
                     </div>
-                    <h3 class="font-serif text-base sm:text-lg font-semibold text-cypress leading-tight" data-i18n="stat_wifi">Wi-Fi Rechargeable</h3>
-                    <p class="text-[10px] sm:text-[11px] text-muted mt-0.5 leading-tight" data-i18n="stat_wifi_sub">Recharge à la demande</p>
                 </div>
             </div>
         </div>
     </section>
 
     <!-- ==================== 3. ABOUT / L'EXPÉRIENCE SECTION ==================== -->
-    <section id="about" class="py-14 sm:py-24 bg-limestone">
+    <section id="about" class="py-10 sm:py-16 bg-limestone">
         <div class="max-w-7xl mx-auto px-4 sm:px-8">
             <div class="grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-16 items-center">
                 <!-- Left: Asymmetric Editorial Framed Image + Overlapping Accent Card -->
@@ -577,54 +744,40 @@
                         <span class="w-8 h-[1px] bg-terracotta"></span>
                         <span data-i18n="about_subtitle">L'Expérience</span>
                     </div>
-
                     <h2 class="font-serif text-3xl sm:text-5xl font-semibold text-cypress leading-tight mb-5" data-i18n="about_title">
                         L'élégance méditerranéenne au cœur de Djerba
                     </h2>
-
                     <p class="text-muted text-sm sm:text-base leading-relaxed mb-4" data-i18n="about_desc_1">
-                        Diar Salem est une résidence de vacances composée de 6 villas de standing, située sur la magnifique île de Djerba. Inspirées du style méditerranéen et du charme djerbien, nos villas vous offrent un cadre idéal pour des vacances en famille ou entre amis.
+                        Diar Salem est une résidence de vacances composée de 6 villas de standing, située à Mezraia sur la magnifique île de Djerba. Inspirées du style méditerranéen et du charme djerbien, nos villas vous offrent un cadre idéal pour des vacances en famille ou entre amis.
                     </p>
                     <p class="text-muted text-sm sm:text-base leading-relaxed mb-7" data-i18n="about_desc_2">
                         Chaque villa dispose de 2 chambres spacieuses, une piscine privée avec cascade, un espace barbecue, une terrasse avec salon extérieur, un garage, et une cuisine entièrement équipée.
                     </p>
 
-                    <div class="grid grid-cols-2 gap-2.5 sm:gap-3.5">
-                        <div class="flex items-center gap-2.5 sm:gap-3.5 p-3 sm:p-4 rounded-2xl bg-sand/70 border border-sandDeep/80">
-                            <div class="w-8 h-8 sm:w-10 sm:h-10 rounded-xl bg-cobalt/10 text-cobalt flex items-center justify-center shrink-0 text-xs sm:text-sm">
-                                <i class="fas fa-water"></i>
-                            </div>
-                            <span class="text-xs sm:text-sm font-semibold text-cypress leading-snug" data-i18n="about_h_1">Piscine privée avec cascade</span>
+                    <div class="grid grid-cols-1 sm:grid-cols-2 gap-3">
+                        <div class="flex items-center gap-3 px-4 py-3 rounded-2xl bg-sand/70 border border-sandDeep/80">
+                            <i class="fas fa-water-ladder text-terracotta text-sm"></i>
+                            <span class="text-xs sm:text-sm font-medium text-cypress" data-i18n="about_h_1">Piscine privée avec cascade</span>
                         </div>
-                        <div class="flex items-center gap-2.5 sm:gap-3.5 p-3 sm:p-4 rounded-2xl bg-sand/70 border border-sandDeep/80">
-                            <div class="w-8 h-8 sm:w-10 sm:h-10 rounded-xl bg-terracotta/10 text-terracotta flex items-center justify-center shrink-0 text-xs sm:text-sm">
-                                <i class="fas fa-bed"></i>
-                            </div>
-                            <span class="text-xs sm:text-sm font-semibold text-cypress leading-snug" data-i18n="about_h_2">2 chambres spacieuses</span>
+                        <div class="flex items-center gap-3 px-4 py-3 rounded-2xl bg-sand/70 border border-sandDeep/80">
+                            <i class="fas fa-bed text-terracotta text-sm"></i>
+                            <span class="text-xs sm:text-sm font-medium text-cypress" data-i18n="about_h_2">2 chambres spacieuses</span>
                         </div>
-                        <div class="flex items-center gap-2.5 sm:gap-3.5 p-3 sm:p-4 rounded-2xl bg-sand/70 border border-sandDeep/80">
-                            <div class="w-8 h-8 sm:w-10 sm:h-10 rounded-xl bg-terracotta/10 text-terracotta flex items-center justify-center shrink-0 text-xs sm:text-sm">
-                                <i class="fas fa-fire-burner"></i>
-                            </div>
-                            <span class="text-xs sm:text-sm font-semibold text-cypress leading-snug" data-i18n="about_h_3">Espace barbecue</span>
+                        <div class="flex items-center gap-3 px-4 py-3 rounded-2xl bg-sand/70 border border-sandDeep/80">
+                            <i class="fas fa-fire-burner text-terracotta text-sm"></i>
+                            <span class="text-xs sm:text-sm font-medium text-cypress" data-i18n="about_h_3">Espace barbecue</span>
                         </div>
-                        <div class="flex items-center gap-2.5 sm:gap-3.5 p-3 sm:p-4 rounded-2xl bg-sand/70 border border-sandDeep/80">
-                            <div class="w-8 h-8 sm:w-10 sm:h-10 rounded-xl bg-cobalt/10 text-cobalt flex items-center justify-center shrink-0 text-xs sm:text-sm">
-                                <i class="fas fa-utensils"></i>
-                            </div>
-                            <span class="text-xs sm:text-sm font-semibold text-cypress leading-snug" data-i18n="about_h_4">Cuisine entièrement équipée</span>
+                        <div class="flex items-center gap-3 px-4 py-3 rounded-2xl bg-sand/70 border border-sandDeep/80">
+                            <i class="fas fa-utensils text-terracotta text-sm"></i>
+                            <span class="text-xs sm:text-sm font-medium text-cypress" data-i18n="about_h_4">Cuisine entièrement équipée</span>
                         </div>
-                        <div class="flex items-center gap-2.5 sm:gap-3.5 p-3 sm:p-4 rounded-2xl bg-sand/70 border border-sandDeep/80">
-                            <div class="w-8 h-8 sm:w-10 sm:h-10 rounded-xl bg-terracotta/10 text-terracotta flex items-center justify-center shrink-0 text-xs sm:text-sm">
-                                <i class="fas fa-couch"></i>
-                            </div>
-                            <span class="text-xs sm:text-sm font-semibold text-cypress leading-snug" data-i18n="about_h_5">Terrasse & salon extérieur</span>
+                        <div class="flex items-center gap-3 px-4 py-3 rounded-2xl bg-sand/70 border border-sandDeep/80">
+                            <i class="fas fa-couch text-terracotta text-sm"></i>
+                            <span class="text-xs sm:text-sm font-medium text-cypress" data-i18n="about_h_5">Terrasse & salon extérieur</span>
                         </div>
-                        <div class="flex items-center gap-2.5 sm:gap-3.5 p-3 sm:p-4 rounded-2xl bg-sand/70 border border-sandDeep/80">
-                            <div class="w-8 h-8 sm:w-10 sm:h-10 rounded-xl bg-cypress/10 text-cypress flex items-center justify-center shrink-0 text-xs sm:text-sm">
-                                <i class="fas fa-car"></i>
-                            </div>
-                            <span class="text-xs sm:text-sm font-semibold text-cypress leading-snug" data-i18n="about_h_6">Garage privé</span>
+                        <div class="flex items-center gap-3 px-4 py-3 rounded-2xl bg-sand/70 border border-sandDeep/80">
+                            <i class="fas fa-car text-terracotta text-sm"></i>
+                            <span class="text-xs sm:text-sm font-medium text-cypress" data-i18n="about_h_6">Garage privé</span>
                         </div>
                     </div>
                 </div>
@@ -632,57 +785,52 @@
         </div>
     </section>
 
-    <!-- ==================== 4. GALLERY (MOBILE CAROUSEL / LAPTOP GRID) ==================== -->
-    <section id="gallery" class="py-12 sm:py-20 bg-white border-y border-sandDeep/60">
+    <!-- ==================== 4. GALLERY ("GALERIE") ==================== -->
+    <section id="gallery" class="py-14 sm:py-24 bg-white border-y border-sandDeep/70">
         <div class="max-w-7xl mx-auto px-4 sm:px-8">
-            <!-- Header & Desktop Count Badge -->
-            <div class="flex flex-col sm:flex-row sm:items-end justify-between gap-4 mb-6 sm:mb-8 reveal">
+            <div class="flex flex-col md:flex-row md:items-end justify-between gap-4 mb-6 sm:mb-8 reveal">
                 <div>
-                    <div class="inline-flex items-center gap-2.5 text-[11px] sm:text-xs font-semibold uppercase tracking-[0.24em] text-terracotta mb-2">
-                        <span class="w-6 h-[1px] bg-terracotta"></span>
+                    <div class="inline-flex items-center gap-3 text-xs font-semibold uppercase tracking-[0.25em] text-terracotta mb-2">
+                        <span class="w-8 h-[1px] bg-terracotta"></span>
                         <span data-i18n="gallery_subtitle">Galerie</span>
                     </div>
-                    <h2 class="font-serif text-3xl sm:text-4xl font-semibold text-cypress" data-i18n="gallery_title">Visite virtuelle</h2>
-                    <p class="text-muted text-xs sm:text-sm mt-1 max-w-xl" data-i18n="gallery_tap_hint">Faites glisser pour explorer et touchez une photo pour l'agrandir.</p>
+                    <h2 class="font-serif text-3xl sm:text-5xl font-semibold text-cypress" data-i18n="gallery_title">Visite virtuelle</h2>
+                    <p class="text-xs sm:text-sm text-muted mt-1" data-i18n="gallery_tap_hint">Faites glisser pour explorer et touchez une photo pour l'agrandir.</p>
                 </div>
 
-                <!-- Desktop Photo Count Pill -->
-                <div class="hidden md:flex items-center gap-2">
-                    <span id="galleryDesktopCount" class="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-limestone border border-sandDeep text-xs font-semibold text-cypress">
-                        <i class="fas fa-images text-terracotta"></i>
-                        <span id="galleryDesktopCountText">47 photos</span>
-                    </span>
+                <!-- Desktop Photo Count -->
+                <div class="hidden md:flex items-center gap-2 text-xs font-semibold text-muted bg-limestone border border-sandDeep px-3.5 py-1.5 rounded-full">
+                    <i class="fas fa-images text-terracotta"></i>
+                    <span id="galleryDesktopCountText">47 photos</span>
                 </div>
             </div>
 
-            <!-- Compact Filter Pills Matching Your Image Subfolders -->
-            <div class="flex items-center gap-2 mb-5 sm:mb-7 overflow-x-auto no-scrollbar pb-1 -mx-4 px-4 sm:mx-0 sm:px-0 sm:flex-wrap reveal" role="tablist" aria-label="Filtrer la galerie">
-                <button type="button" class="filter-btn active shrink-0 px-3.5 py-1.5 rounded-full text-xs font-semibold transition-all bg-cypress text-white border border-cypress cursor-pointer" data-filter="all" data-i18n="filter_all">Tout</button>
-                <button type="button" class="filter-btn shrink-0 px-3.5 py-1.5 rounded-full text-xs font-semibold transition-all bg-limestone text-muted border border-sandDeep hover:border-terracotta hover:text-terracotta cursor-pointer" data-filter="exterior" data-i18n="filter_exterior">Extérieur & Piscine</button>
-                <button type="button" class="filter-btn shrink-0 px-3.5 py-1.5 rounded-full text-xs font-semibold transition-all bg-limestone text-muted border border-sandDeep hover:border-terracotta hover:text-terracotta cursor-pointer" data-filter="living" data-i18n="filter_living">Salon</button>
-                <button type="button" class="filter-btn shrink-0 px-3.5 py-1.5 rounded-full text-xs font-semibold transition-all bg-limestone text-muted border border-sandDeep hover:border-terracotta hover:text-terracotta cursor-pointer" data-filter="dining" data-i18n="filter_dining">Salle à manger</button>
-                <button type="button" class="filter-btn shrink-0 px-3.5 py-1.5 rounded-full text-xs font-semibold transition-all bg-limestone text-muted border border-sandDeep hover:border-terracotta hover:text-terracotta cursor-pointer" data-filter="kitchen" data-i18n="filter_kitchen">Cuisine</button>
-                <button type="button" class="filter-btn shrink-0 px-3.5 py-1.5 rounded-full text-xs font-semibold transition-all bg-limestone text-muted border border-sandDeep hover:border-terracotta hover:text-terracotta cursor-pointer" data-filter="master" data-i18n="filter_master">Chambre Principale</button>
-                <button type="button" class="filter-btn shrink-0 px-3.5 py-1.5 rounded-full text-xs font-semibold transition-all bg-limestone text-muted border border-sandDeep hover:border-terracotta hover:text-terracotta cursor-pointer" data-filter="twin" data-i18n="filter_twin">Chambre Double</button>
-                <button type="button" class="filter-btn shrink-0 px-3.5 py-1.5 rounded-full text-xs font-semibold transition-all bg-limestone text-muted border border-sandDeep hover:border-terracotta hover:text-terracotta cursor-pointer" data-filter="bathroom" data-i18n="filter_bathroom">Salle de bain</button>
+            <!-- Category Filter Pills -->
+            <div class="flex items-center gap-2 overflow-x-auto no-scrollbar pb-3 mb-5 reveal">
+                <button type="button" class="filter-btn active shrink-0 px-4 py-2 rounded-full text-xs font-semibold bg-cypress text-white border border-cypress transition-colors cursor-pointer" data-filter="all" data-i18n="filter_all">Tout</button>
+                <button type="button" class="filter-btn shrink-0 px-4 py-2 rounded-full text-xs font-semibold bg-limestone text-muted hover:text-cypress border border-sandDeep transition-colors cursor-pointer" data-filter="exterior" data-i18n="filter_exterior">Extérieur & Piscine</button>
+                <button type="button" class="filter-btn shrink-0 px-4 py-2 rounded-full text-xs font-semibold bg-limestone text-muted hover:text-cypress border border-sandDeep transition-colors cursor-pointer" data-filter="living" data-i18n="filter_living">Salon</button>
+                <button type="button" class="filter-btn shrink-0 px-4 py-2 rounded-full text-xs font-semibold bg-limestone text-muted hover:text-cypress border border-sandDeep transition-colors cursor-pointer" data-filter="dining" data-i18n="filter_dining">Salle à manger</button>
+                <button type="button" class="filter-btn shrink-0 px-4 py-2 rounded-full text-xs font-semibold bg-limestone text-muted hover:text-cypress border border-sandDeep transition-colors cursor-pointer" data-filter="kitchen" data-i18n="filter_kitchen">Cuisine</button>
+                <button type="button" class="filter-btn shrink-0 px-4 py-2 rounded-full text-xs font-semibold bg-limestone text-muted hover:text-cypress border border-sandDeep transition-colors cursor-pointer" data-filter="master" data-i18n="filter_master">Chambre Principale</button>
+                <button type="button" class="filter-btn shrink-0 px-4 py-2 rounded-full text-xs font-semibold bg-limestone text-muted hover:text-cypress border border-sandDeep transition-colors cursor-pointer" data-filter="twin" data-i18n="filter_twin">Chambre Double</button>
+                <button type="button" class="filter-btn shrink-0 px-4 py-2 rounded-full text-xs font-semibold bg-limestone text-muted hover:text-cypress border border-sandDeep transition-colors cursor-pointer" data-filter="bathroom" data-i18n="filter_bathroom">Salle de bain</button>
             </div>
 
-            <!-- Mobile: Horizontal Snap Carousel | Tablet & Laptop (md+): Responsive Grid -->
-            <div id="galleryCarousel" class="carousel-track flex gap-3 overflow-x-auto no-scrollbar pb-3 -mx-4 px-4 md:mx-0 md:px-0 md:pb-0 md:grid md:grid-cols-3 lg:grid-cols-4 md:gap-4 lg:gap-5 md:overflow-visible reveal"></div>
-
-            <!-- Mobile-Only Carousel Progress & Arrows -->
-            <div class="mt-4 flex md:hidden items-center justify-between gap-4">
-                <div id="carouselDots" class="flex items-center gap-1.5 flex-1 max-w-[200px]"></div>
-                <div class="flex items-center gap-2 shrink-0">
-                    <span id="carouselCounterMobile" class="text-[11px] font-semibold text-muted">1 / 47</span>
-                    <button id="carouselPrevMobile" type="button" aria-label="Précédent" class="w-8 h-8 rounded-full bg-limestone border border-sandDeep text-cypress flex items-center justify-center cursor-pointer">
-                        <i class="fas fa-chevron-left text-[11px]"></i>
-                    </button>
-                    <button id="carouselNextMobile" type="button" aria-label="Suivant" class="w-8 h-8 rounded-full bg-limestone border border-sandDeep text-cypress flex items-center justify-center cursor-pointer">
-                        <i class="fas fa-chevron-right text-[11px]"></i>
-                    </button>
+            <!-- Mobile Carousel Controls -->
+            <div class="flex md:hidden items-center justify-between mb-3">
+                <span id="carouselCounterMobile" class="text-xs font-semibold text-muted">1 / 47</span>
+                <div class="flex items-center gap-2">
+                    <button id="carouselPrevMobile" type="button" aria-label="Photo précédente" class="w-8 h-8 rounded-full bg-limestone border border-sandDeep text-cypress flex items-center justify-center text-xs cursor-pointer"><i class="fas fa-chevron-left rtl:rotate-180"></i></button>
+                    <button id="carouselNextMobile" type="button" aria-label="Photo suivante" class="w-8 h-8 rounded-full bg-limestone border border-sandDeep text-cypress flex items-center justify-center text-xs cursor-pointer"><i class="fas fa-chevron-right rtl:rotate-180"></i></button>
                 </div>
             </div>
+
+            <!-- Responsive Carousel (Mobile) / Grid (Desktop) -->
+            <div id="galleryCarousel" class="carousel-track flex md:grid md:grid-cols-3 lg:grid-cols-4 gap-3 sm:gap-4 overflow-x-auto md:overflow-visible no-scrollbar pb-2"></div>
+
+            <!-- Mobile Progress / Dots -->
+            <div id="carouselDots" class="flex md:hidden items-center justify-center gap-1.5 mt-4"></div>
 
             <!-- Desktop-Only Show More / Show Less Button -->
             <div id="galleryExpandWrap" class="hidden md:flex justify-center mt-8">
@@ -768,8 +916,8 @@
                     <div class="w-9 h-9 sm:w-12 sm:h-12 rounded-xl sm:rounded-2xl bg-terracotta/12 text-terracotta group-hover:bg-terracotta group-hover:text-white transition-colors flex items-center justify-center text-sm sm:text-lg mb-3 sm:mb-4">
                         <i class="fas fa-wifi"></i>
                     </div>
-                    <h3 class="font-serif text-base sm:text-xl font-semibold text-cypress mb-1" data-i18n="feat_wifi">Wi-Fi Rechargeable</h3>
-                    <p class="text-[11px] sm:text-xs text-muted leading-relaxed" data-i18n="feat_wifi_desc">Box Wi-Fi rechargeable selon vos besoins</p>
+                    <h3 class="font-serif text-base sm:text-xl font-semibold text-cypress mb-1" data-i18n="feat_wifi">Wi-Fi Illimité</h3>
+                    <p class="text-[11px] sm:text-xs text-muted leading-relaxed" data-i18n="feat_wifi_desc">Connexion Wi-Fi illimitée et gratuite</p>
                 </div>
 
                 <div class="group bg-limestone rounded-2xl sm:rounded-3xl p-4 sm:p-6 border border-sandDeep/80 hover:border-terracotta/50 hover:-translate-y-1 transition-all duration-300 shadow-sm hover:shadow-card reveal">
@@ -801,7 +949,7 @@
                         <span data-i18n="location_subtitle">Localisation</span>
                     </div>
                     <h2 class="font-serif text-3xl sm:text-5xl font-semibold text-cypress mb-2" data-i18n="location_title">Où nous trouver</h2>
-                    <p class="text-xs sm:text-sm font-medium text-cobalt mb-6" data-i18n="location_heading">Diar Salem – Djerba, Tunisie</p>
+                    <p class="text-xs sm:text-sm font-medium text-cobalt mb-6" data-i18n="location_heading">Diar Salem – Mezraia, Djerba, Tunisie</p>
 
                     <div class="space-y-4 sm:space-y-5">
                         <div class="flex items-start gap-3.5">
@@ -810,7 +958,7 @@
                             </div>
                             <div>
                                 <h3 class="text-xs sm:text-sm font-semibold text-cypress mb-0.5" data-i18n="location_address_label">Point de rendez-vous</h3>
-                                <p class="text-xs sm:text-sm text-muted leading-relaxed" data-i18n="location_address">Djerba, Medenine, Tunisie — Notre agent vous accueillera à ce point et vous guidera jusqu'aux villas.</p>
+                                <p class="text-xs sm:text-sm text-muted leading-relaxed" data-i18n="location_address">Mezraia, Djerba, Tunisie — Notre agent vous accueillera à ce point et vous guidera jusqu'aux villas.</p>
                             </div>
                         </div>
 
@@ -847,8 +995,8 @@
                         </div>
 
                         <div class="flex items-start gap-3.5">
-                            <div class="w-9 h-9 rounded-full bg-sand border border-sandDeep text-terracotta flex items-center justify-center shrink-0 mt-0.5 text-xs">
-                                <i class="fas fa-mosque"></i>
+                            <div class="w-9 h-9 rounded-full bg-sand border border-sandDeep text-cobalt flex items-center justify-center shrink-0 mt-0.5 text-xs">
+                                <i class="fas fa-landmark"></i>
                             </div>
                             <div>
                                 <h3 class="text-xs sm:text-sm font-semibold text-cypress mb-0.5" data-i18n="location_culture_label">Culture</h3>
@@ -858,27 +1006,34 @@
                     </div>
                 </div>
 
+                <!-- Right: Interactive Map Card -->
                 <div class="lg:col-span-7 reveal">
-                    <div class="rounded-2xl sm:rounded-3xl overflow-hidden shadow-editorial border border-sandDeep bg-sand h-[320px] sm:h-[440px] relative">
-                        <iframe
-                            src="https://maps.google.com/maps?q=33.851938,10.981549&z=15&output=embed"
-                            class="w-full h-full border-0"
-                            allowfullscreen=""
-                            loading="eager"
-                            referrerpolicy="no-referrer-when-downgrade"
-                            title="Localisation Diar Salem Djerba">
-                        </iframe>
-
-                        <!-- Mobile & Desktop One-Tap App Launch Bar -->
-                        <div class="absolute bottom-3 inset-x-3 flex items-center justify-center sm:justify-end gap-2 pointer-events-none">
-                            <a href="https://www.google.com/maps/dir/?api=1&destination=33.851938,10.981549" target="_blank" rel="noopener" class="pointer-events-auto inline-flex items-center gap-2 px-3.5 py-2 rounded-full bg-cypress/95 hover:bg-terracotta text-white text-xs font-semibold shadow-editorial backdrop-blur-md border border-white/15 transition-colors">
-                                <i class="fas fa-diamond-turn-right text-terracotta"></i>
-                                <span data-i18n="map_open_gmaps">Google Maps</span>
-                            </a>
-                            <a href="https://maps.apple.com/?daddr=33.851938,10.981549&q=Diar+Salem+Djerba" target="_blank" rel="noopener" class="pointer-events-auto inline-flex items-center gap-2 px-3.5 py-2 rounded-full bg-limestone/95 hover:bg-sand text-cypress text-xs font-semibold shadow-editorial backdrop-blur-md border border-sandDeep transition-colors">
-                                <i class="fab fa-apple text-sm"></i>
-                                <span data-i18n="map_open_apple">Apple Maps</span>
-                            </a>
+                    <div class="rounded-3xl overflow-hidden shadow-editorial border border-sandDeep bg-sand">
+                        <div class="relative h-[300px] sm:h-[400px] w-full bg-sand">
+                            <iframe
+                                src="https://maps.google.com/maps?q=33.851938,10.981549&z=15&output=embed"
+                                class="w-full h-full border-0"
+                                allowfullscreen=""
+                                loading="lazy"
+                                referrerpolicy="no-referrer-when-downgrade"
+                                title="Diar Salem – Mezraia, Djerba, Tunisie">
+                            </iframe>
+                        </div>
+                        <div class="p-3.5 sm:p-4 bg-white border-t border-sandDeep flex flex-wrap items-center justify-between gap-2.5">
+                            <div class="flex items-center gap-2 text-xs text-muted">
+                                <i class="fas fa-location-crosshairs text-terracotta"></i>
+                                <span>33.8519° N, 10.9815° E</span>
+                            </div>
+                            <div class="flex items-center gap-2">
+                                <a href="https://www.google.com/maps/dir/?api=1&destination=33.851938,10.981549" target="_blank" rel="noopener" class="px-3.5 py-1.5 rounded-full bg-cypress hover:bg-terracotta text-white text-xs font-semibold transition-colors inline-flex items-center gap-1.5">
+                                    <i class="fas fa-map-marked-alt text-[10px]"></i>
+                                    <span data-i18n="map_open_gmaps">Google Maps</span>
+                                </a>
+                                <a href="https://maps.apple.com/?daddr=33.851938,10.981549&q=Diar+Salem+Mezraia+Djerba" target="_blank" rel="noopener" class="px-3.5 py-1.5 rounded-full bg-limestone hover:bg-sand border border-sandDeep text-cypress text-xs font-semibold transition-colors inline-flex items-center gap-1.5">
+                                    <i class="fab fa-apple text-xs"></i>
+                                    <span data-i18n="map_open_apple">Apple Maps</span>
+                                </a>
+                            </div>
                         </div>
                     </div>
                 </div>
@@ -886,53 +1041,44 @@
         </div>
     </section>
 
-    <!-- ==================== 7. COMPACT CONTACT & WHATSAPP BOOKING ==================== -->
-    <section id="contact" class="py-12 sm:py-20 bg-cypress text-white relative overflow-hidden">
-        <div class="absolute -top-28 -right-28 w-72 h-72 rounded-full bg-terracotta/10 blur-3xl pointer-events-none"></div>
-        <div class="absolute -bottom-28 -left-28 w-72 h-72 rounded-full bg-cobalt/15 blur-3xl pointer-events-none"></div>
-
-        <div class="relative z-10 max-w-3xl mx-auto px-4 sm:px-8">
-            <div class="text-center max-w-xl mx-auto mb-7 sm:mb-10 reveal">
-                <div class="inline-flex items-center gap-2.5 text-[11px] sm:text-xs font-semibold uppercase tracking-[0.24em] text-terracotta mb-2">
-                    <span class="w-5 h-[1px] bg-terracotta"></span>
-                    <span data-i18n="contact_subtitle">Contact</span>
-                    <span class="w-5 h-[1px] bg-terracotta"></span>
+    <!-- ==================== 7. BOOKING / RESERVATION SECTION ==================== -->
+    <section id="contact" class="py-14 sm:py-24 bg-cypress text-white relative overflow-hidden">
+        <div class="max-w-4xl mx-auto px-4 sm:px-8 relative z-10">
+            <div class="text-center max-w-2xl mx-auto mb-8 sm:mb-10 reveal">
+                <div class="inline-flex items-center gap-3 text-xs font-semibold uppercase tracking-[0.25em] text-terracotta mb-2.5">
+                    <span class="w-6 h-[1px] bg-terracotta"></span>
+                    <span data-i18n="contact_subtitle">Réserver</span>
+                    <span class="w-6 h-[1px] bg-terracotta"></span>
                 </div>
-                <h2 class="font-serif text-3xl sm:text-4xl font-semibold text-white mb-2" data-i18n="contact_title">Réservez votre séjour</h2>
-                <p class="text-white/70 text-xs sm:text-sm leading-relaxed" data-i18n="contact_desc">
-                    Contactez notre agence immobilière pour réserver votre villa. Nous sommes disponibles par WhatsApp, Email ou Messenger.
-                </p>
+                <h2 class="font-serif text-3xl sm:text-5xl font-semibold text-white mb-3" data-i18n="contact_title">Réservez votre séjour</h2>
+                <p class="text-white/75 text-xs sm:text-base" data-i18n="contact_desc">Remplissez le formulaire ci-dessous ou contactez-nous directement par WhatsApp, Instagram, Email ou Messenger.</p>
             </div>
 
-            <!-- Compact WhatsApp Quick Inquiry Card -->
-            <div class="bg-cypressLight/85 backdrop-blur-xl border border-white/10 rounded-2xl p-4 sm:p-6 shadow-editorial mb-4 sm:mb-5 overflow-hidden reveal">
-                <div class="flex flex-wrap items-center justify-between gap-2 mb-4 pb-3 border-b border-white/10">
-                    <h3 class="font-serif text-lg sm:text-2xl text-white font-medium leading-tight" data-i18n="booking_title">Demande rapide via WhatsApp</h3>
+            <!-- Compact Reservation Request Card (Diar Salem Website Agent) -->
+            <div class="bg-cypressLight/85 backdrop-blur-xl border border-white/10 rounded-2xl p-5 sm:p-7 shadow-editorial mb-4 sm:mb-5 overflow-hidden reveal">
+                <div class="flex flex-wrap items-center justify-between gap-2 mb-5 pb-3.5 border-b border-white/10">
+                    <div>
+                        <h3 class="font-serif text-xl sm:text-2xl text-white font-medium leading-tight" data-i18n="booking_title">Formulaire de demande de réservation</h3>
+                        <p class="text-[11px] sm:text-xs text-white/60 mt-0.5" data-i18n="booking_sub">Remplissez vos informations, notre équipe vous contactera pour confirmer.</p>
+                    </div>
                     <span class="inline-flex items-center gap-1.5 text-[10px] sm:text-xs font-medium text-emerald-400 bg-emerald-400/10 border border-emerald-400/20 px-2.5 py-0.5 rounded-full shrink-0">
                         <span class="w-1.5 h-1.5 rounded-full bg-emerald-400 animate-pulse"></span>
                         <span data-i18n="booking_fast">Réponse rapide</span>
                     </span>
                 </div>
 
-                <!-- Bulletproof iOS-Safe Form Layout (No Overlap / No Overflow) -->
-                <form id="bookingForm" class="grid grid-cols-1 sm:grid-cols-12 gap-3 items-end">
-                    <!-- Check-in -->
-                    <div class="sm:col-span-4 w-full min-w-0">
-                        <label for="checkinDate" class="block text-[10px] sm:text-[11px] font-semibold uppercase tracking-wider text-white/65 mb-1" data-i18n="booking_checkin">Arrivée</label>
-                        <input type="date" id="checkinDate" class="w-full max-w-full min-w-0 h-10 px-3 rounded-xl bg-cypress border border-white/15 text-white text-sm focus:outline-none focus:border-terracotta transition-colors">
-                    </div>
-
-                    <!-- Check-out -->
-                    <div class="sm:col-span-4 w-full min-w-0">
-                        <label for="checkoutDate" class="block text-[10px] sm:text-[11px] font-semibold uppercase tracking-wider text-white/65 mb-1" data-i18n="booking_checkout">Départ</label>
-                        <input type="date" id="checkoutDate" class="w-full max-w-full min-w-0 h-10 px-3 rounded-xl bg-cypress border border-white/15 text-white text-sm focus:outline-none focus:border-terracotta transition-colors">
-                    </div>
-
-                    <!-- Guests + Submit Button -->
-                    <div class="sm:col-span-4 flex items-end gap-2.5 w-full min-w-0">
-                        <div class="w-24 shrink-0 relative">
-                            <label for="guestsCount" class="block text-[10px] sm:text-[11px] font-semibold uppercase tracking-wider text-white/65 mb-1" data-i18n="booking_guests">Pers.</label>
-                            <select id="guestsCount" class="w-full h-10 pl-3 pr-7 rounded-xl bg-cypress border border-white/15 text-white text-sm focus:outline-none focus:border-terracotta transition-colors">
+                <!-- Reservation Request Form -->
+                <form id="bookingForm" class="space-y-4">
+                    <!-- Row 1: Full Name & Guests -->
+                    <div class="grid grid-cols-1 sm:grid-cols-12 gap-3">
+                        <div class="sm:col-span-8 w-full min-w-0">
+                            <label for="guestFullName" class="block text-[10px] sm:text-[11px] font-semibold uppercase tracking-wider text-white/70 mb-1.5" data-i18n="booking_name">Nom complet *</label>
+                            <input type="text" id="guestFullName" required maxlength="60" placeholder="Ex: Ahmed Ben Salem" class="w-full h-11 px-3.5 rounded-xl bg-cypress border border-white/15 text-white placeholder:text-white/35 text-sm focus:outline-none focus:border-terracotta transition-colors">
+                        </div>
+                        <div class="sm:col-span-4 w-full min-w-0 relative">
+                            <label for="guestsCount" class="block text-[10px] sm:text-[11px] font-semibold uppercase tracking-wider text-white/70 mb-1.5" data-i18n="booking_guests">Voyageurs *</label>
+                            <select id="guestsCount" class="w-full h-11 pl-3.5 pr-8 rounded-xl bg-cypress border border-white/15 text-white text-sm focus:outline-none focus:border-terracotta transition-colors">
+                                <option value="1">1</option>
                                 <option value="2">2</option>
                                 <option value="3">3</option>
                                 <option value="4" selected>4</option>
@@ -940,29 +1086,98 @@
                                 <option value="6">6</option>
                                 <option value="6+">6+</option>
                             </select>
-                            <i class="fas fa-chevron-down text-[10px] text-white/55 pointer-events-none absolute right-2.5 bottom-3.5 rtl:right-auto rtl:left-2.5"></i>
+                            <i class="fas fa-chevron-down text-[10px] text-white/55 pointer-events-none absolute right-3 bottom-4 rtl:right-auto rtl:left-3"></i>
                         </div>
-                        <button type="submit" class="flex-1 h-10 inline-flex items-center justify-center gap-1.5 px-3 rounded-xl bg-terracotta hover:bg-terracottaHover text-white text-xs sm:text-sm font-semibold transition-all shadow-glow cursor-pointer">
-                            <i class="fab fa-whatsapp text-sm"></i>
-                            <span data-i18n="booking_btn">Réserver</span>
-                        </button>
                     </div>
+
+                    <!-- Row 2: Check-in & Check-out Dates -->
+                    <div class="grid grid-cols-1 sm:grid-cols-2 gap-3">
+                        <div class="w-full min-w-0">
+                            <label for="checkinDate" class="block text-[10px] sm:text-[11px] font-semibold uppercase tracking-wider text-white/70 mb-1.5" data-i18n="booking_checkin">Date d'arrivée *</label>
+                            <input type="date" id="checkinDate" required class="w-full max-w-full min-w-0 h-11 px-3.5 rounded-xl bg-cypress border border-white/15 text-white text-sm focus:outline-none focus:border-terracotta transition-colors">
+                        </div>
+                        <div class="w-full min-w-0">
+                            <label for="checkoutDate" class="block text-[10px] sm:text-[11px] font-semibold uppercase tracking-wider text-white/70 mb-1.5" data-i18n="booking_checkout">Date de départ *</label>
+                            <input type="date" id="checkoutDate" required class="w-full max-w-full min-w-0 h-11 px-3.5 rounded-xl bg-cypress border border-white/15 text-white text-sm focus:outline-none focus:border-terracotta transition-colors">
+                        </div>
+                    </div>
+
+                    <!-- Row 3: Preferred Communication Channel -->
+                    <div>
+                        <span class="block text-[10px] sm:text-[11px] font-semibold uppercase tracking-wider text-white/70 mb-1.5" data-i18n="booking_channel_label">Comment souhaitez-vous être contacté ? *</span>
+                        <div class="grid grid-cols-2 gap-2.5">
+                            <label class="flex items-center justify-center gap-2 h-11 rounded-xl border border-white/15 bg-cypress cursor-pointer has-[:checked]:border-[#25D366] has-[:checked]:bg-[#25D366]/15 text-xs sm:text-sm font-semibold text-white/80 has-[:checked]:text-white transition-all">
+                                <input type="radio" name="contactMethod" value="whatsapp" checked class="sr-only">
+                                <i class="fab fa-whatsapp text-[#25D366] text-base"></i>
+                                <span>WhatsApp</span>
+                            </label>
+                            <label class="flex items-center justify-center gap-2 h-11 rounded-xl border border-white/15 bg-cypress cursor-pointer has-[:checked]:border-terracotta has-[:checked]:bg-terracotta/20 text-xs sm:text-sm font-semibold text-white/80 has-[:checked]:text-white transition-all">
+                                <input type="radio" name="contactMethod" value="email" class="sr-only">
+                                <i class="fas fa-envelope text-terracotta text-sm"></i>
+                                <span>Email</span>
+                            </label>
+                        </div>
+                    </div>
+
+                    <!-- Row 4: Phone/WhatsApp & Email -->
+                    <div class="grid grid-cols-1 sm:grid-cols-2 gap-3">
+                        <div class="w-full min-w-0">
+                            <label for="guestPhone" class="block text-[10px] sm:text-[11px] font-semibold uppercase tracking-wider text-white/70 mb-1.5" data-i18n="booking_phone">Téléphone / WhatsApp *</label>
+                            <input type="tel" id="guestPhone" required placeholder="+216 XX XXX XXX" class="w-full h-11 px-3.5 rounded-xl bg-cypress border border-white/15 text-white placeholder:text-white/35 text-sm focus:outline-none focus:border-terracotta transition-colors">
+                        </div>
+                        <div class="w-full min-w-0">
+                            <label for="guestEmail" class="block text-[10px] sm:text-[11px] font-semibold uppercase tracking-wider text-white/70 mb-1.5" data-i18n="booking_email">Adresse Email</label>
+                            <input type="email" id="guestEmail" placeholder="exemple@email.com" class="w-full h-11 px-3.5 rounded-xl bg-cypress border border-white/15 text-white placeholder:text-white/35 text-sm focus:outline-none focus:border-terracotta transition-colors">
+                        </div>
+                    </div>
+
+                    <!-- Row 5: Optional Notes -->
+                    <div>
+                        <label for="guestNotes" class="block text-[10px] sm:text-[11px] font-semibold uppercase tracking-wider text-white/70 mb-1.5" data-i18n="booking_notes">Remarques / Demandes spéciales</label>
+                        <textarea id="guestNotes" rows="2" placeholder="Heure d'arrivée estimée, questions ou demandes particulières..." class="w-full p-3.5 rounded-xl bg-cypress border border-white/15 text-white placeholder:text-white/35 text-sm focus:outline-none focus:border-terracotta transition-colors resize-none"></textarea>
+                    </div>
+
+                    <p id="bookingNotice" class="hidden text-xs font-medium text-amber-300 bg-amber-400/10 border border-amber-400/25 rounded-xl px-3.5 py-2"></p>
+
+                    <!-- Submit Request Button -->
+                    <button type="submit" id="bookingSubmitBtn" class="w-full h-12 inline-flex items-center justify-center gap-2 px-5 rounded-xl bg-terracotta hover:bg-terracottaHover text-white text-sm font-semibold tracking-wide transition-all shadow-glow cursor-pointer">
+                        <i class="fas fa-paper-plane text-xs"></i>
+                        <span data-i18n="booking_btn">Envoyer la demande</span>
+                    </button>
                 </form>
 
-                <p id="bookingNotice" class="hidden mt-2.5 text-[11px] text-amber-300"></p>
+                <!-- All-Done Confirmation Screen (Shown after submitting request) -->
+                <div id="bookingSuccessCard" class="hidden text-center py-4 space-y-4">
+                    <div class="w-16 h-16 mx-auto rounded-full bg-emerald-500/15 border border-emerald-400/30 text-emerald-400 flex items-center justify-center text-3xl">
+                        <i class="fas fa-circle-check"></i>
+                    </div>
+                    <div>
+                        <h4 class="font-serif text-3xl text-white font-semibold" data-i18n="booking_done_title">Votre demande est enregistrée !</h4>
+                        <p id="bookingDoneMessage" class="text-sm text-white/80 leading-relaxed max-w-md mx-auto mt-2"></p>
+                    </div>
+                    <div id="bookingDoneSummary" class="max-w-md mx-auto bg-cypress/80 border border-white/10 rounded-xl p-4 text-start text-xs text-white/80 space-y-1.5"></div>
+                    <button type="button" id="bookingNewRequestBtn" class="inline-flex items-center gap-2 px-5 h-10 rounded-full bg-white/10 hover:bg-white/20 border border-white/20 text-white text-xs font-semibold transition-colors cursor-pointer">
+                        <i class="fas fa-plus text-[10px]"></i>
+                        <span data-i18n="booking_new_btn">Faire une autre demande</span>
+                    </button>
+                </div>
             </div>
 
-            <!-- Compact 3-Column Direct Contact Pills (Single Row on iPhone) -->
-            <div class="grid grid-cols-3 gap-2 sm:gap-3 reveal">
-                <a href="https://wa.me/216XXXXXXXX?text=Bonjour%2C%20je%20suis%20intéressé(e)%20par%20une%20villa%20Diar%20Salem." target="_blank" rel="noopener" class="group flex items-center justify-center gap-1.5 sm:gap-2.5 h-10 sm:h-11 px-2 sm:px-4 rounded-xl bg-[#25D366]/15 hover:bg-[#25D366] border border-[#25D366]/40 text-white text-xs sm:text-sm font-semibold transition-all">
+            <!-- Compact 2x2 (Mobile) / 4-Column (Desktop) Direct Contact Pills -->
+            <div class="grid grid-cols-2 sm:grid-cols-4 gap-2 sm:gap-3 reveal">
+                <a href="https://wa.me/216XXXXXXXX?text=Bonjour%2C%20je%20suis%20intéressé(e)%20par%20une%20villa%20Diar%20Salem." target="_blank" rel="noopener" class="group flex items-center justify-center gap-2 h-10 sm:h-11 px-3 rounded-xl bg-[#25D366]/15 hover:bg-[#25D366] border border-[#25D366]/40 text-white text-xs sm:text-sm font-semibold transition-all">
                     <i class="fab fa-whatsapp text-sm sm:text-base text-[#25D366] group-hover:text-white transition-colors"></i>
                     <span>WhatsApp</span>
                 </a>
-                <a href="mailto:contact@diarsalem.com?subject=Réservation%20Villa%20Diar%20Salem" class="group flex items-center justify-center gap-1.5 sm:gap-2.5 h-10 sm:h-11 px-2 sm:px-4 rounded-xl bg-white/5 hover:bg-terracotta border border-white/15 hover:border-terracotta text-white text-xs sm:text-sm font-semibold transition-all">
+                <a href="https://instagram.com/Diar_Salem_Djerba" target="_blank" rel="noopener" class="group flex items-center justify-center gap-2 h-10 sm:h-11 px-3 rounded-xl bg-[#E1306C]/15 hover:bg-[#E1306C] border border-[#E1306C]/40 text-white text-xs sm:text-sm font-semibold transition-all">
+                    <i class="fab fa-instagram text-sm sm:text-base text-[#F77737] group-hover:text-white transition-colors"></i>
+                    <span>Instagram</span>
+                </a>
+                <a href="mailto:diarsalemdjerba@gmail.com?subject=Réservation%20Villa%20Diar%20Salem" class="group flex items-center justify-center gap-2 h-10 sm:h-11 px-3 rounded-xl bg-white/5 hover:bg-terracotta border border-white/15 hover:border-terracotta text-white text-xs sm:text-sm font-semibold transition-all">
                     <i class="fas fa-envelope text-xs sm:text-sm text-terracotta group-hover:text-white transition-colors"></i>
                     <span>Email</span>
                 </a>
-                <a href="https://m.me/diarsalem" target="_blank" rel="noopener" class="group flex items-center justify-center gap-1.5 sm:gap-2.5 h-10 sm:h-11 px-2 sm:px-4 rounded-xl bg-[#0084FF]/15 hover:bg-[#0084FF] border border-[#0084FF]/40 text-white text-xs sm:text-sm font-semibold transition-all">
+                <a href="https://m.me/diarsalem" target="_blank" rel="noopener" class="group flex items-center justify-center gap-2 h-10 sm:h-11 px-3 rounded-xl bg-[#0084FF]/15 hover:bg-[#0084FF] border border-[#0084FF]/40 text-white text-xs sm:text-sm font-semibold transition-all">
                     <i class="fab fa-facebook-messenger text-sm sm:text-base text-[#33A0FF] group-hover:text-white transition-colors"></i>
                     <span>Messenger</span>
                 </a>
@@ -975,15 +1190,24 @@
         <div class="max-w-7xl mx-auto px-4 sm:px-8">
             <div class="grid grid-cols-1 md:grid-cols-12 gap-8 pb-8 border-b border-white/10">
                 <div class="md:col-span-5">
-                    <a href="#hero" class="inline-block font-serif text-2xl sm:text-3xl font-semibold text-white mb-3">
-                        Diar <span class="text-terracotta italic">Salem</span>
+                    <a href="#hero" class="inline-flex items-center gap-2.5 mb-3 group" aria-label="Diar Salem Djerba">
+                        <svg class="w-7 h-[42px] group-hover:scale-105 transition-transform shrink-0" aria-hidden="true">
+                            <use href="#ds-logo-mark-mini"></use>
+                        </svg>
+                        <svg class="brand-wordmark-svg h-10 w-[160px] shrink-0" preserveAspectRatio="xMinYMid meet" aria-hidden="true">
+                            <use href="#ds-logo-wordmark-nav"></use>
+                        </svg>
+                        <span class="brand-ar-text">
+                            <span class="text-2xl sm:text-3xl font-bold" data-i18n="brand_full">ديار سالم</span>
+                            <span class="text-xs font-semibold" data-i18n="brand_sub_ar">جربة</span>
+                        </span>
                     </a>
                     <p class="text-xs sm:text-sm leading-relaxed max-w-sm" data-i18n="footer_desc">
-                        Villas de luxe avec piscine privée à Djerba, Tunisie. Un séjour méditerranéen d'exception.
+                        Villas de luxe avec piscine privée à Mezraia, Djerba, Tunisie. Un séjour méditerranéen d'exception.
                     </p>
                 </div>
 
-                <div class="md:col-span-4">
+                <div class="md:col-span-3">
                     <h4 class="text-xs font-semibold uppercase tracking-[0.2em] text-white mb-4" data-i18n="footer_links">Liens rapides</h4>
                     <ul class="grid grid-cols-2 md:grid-cols-1 gap-2 text-xs sm:text-sm">
                         <li><a href="#hero" class="hover:text-terracotta transition-colors" data-i18n="nav_home">Accueil</a></li>
@@ -991,22 +1215,24 @@
                         <li><a href="#gallery" class="hover:text-terracotta transition-colors" data-i18n="nav_gallery">Galerie</a></li>
                         <li><a href="#features" class="hover:text-terracotta transition-colors" data-i18n="nav_features">Équipements</a></li>
                         <li><a href="#location" class="hover:text-terracotta transition-colors" data-i18n="nav_location">Localisation</a></li>
+                        <li><a href="#contact" class="hover:text-terracotta transition-colors" data-i18n="nav_contact">Réserver</a></li>
                     </ul>
                 </div>
 
-                <div class="md:col-span-3">
+                <div class="md:col-span-4">
                     <h4 class="text-xs font-semibold uppercase tracking-[0.2em] text-white mb-4" data-i18n="footer_contact">Contact</h4>
                     <ul class="space-y-2.5 text-xs sm:text-sm">
                         <li><a href="https://wa.me/216XXXXXXXX" target="_blank" rel="noopener" class="inline-flex items-center gap-2 hover:text-terracotta transition-colors"><i class="fab fa-whatsapp"></i> WhatsApp</a></li>
-                        <li><a href="mailto:contact@diarsalem.com" class="inline-flex items-center gap-2 hover:text-terracotta transition-colors"><i class="fas fa-envelope"></i> contact@diarsalem.com</a></li>
+                        <li><a href="https://instagram.com/Diar_Salem_Djerba" target="_blank" rel="noopener" class="inline-flex items-center gap-2 hover:text-terracotta transition-colors"><i class="fab fa-instagram"></i> @Diar_Salem_Djerba</a></li>
+                        <li><a href="mailto:diarsalemdjerba@gmail.com" class="inline-flex items-center gap-2 hover:text-terracotta transition-colors"><i class="fas fa-envelope"></i> diarsalemdjerba@gmail.com</a></li>
                         <li><a href="https://m.me/diarsalem" target="_blank" rel="noopener" class="inline-flex items-center gap-2 hover:text-terracotta transition-colors"><i class="fab fa-facebook-messenger"></i> Messenger</a></li>
                     </ul>
                 </div>
             </div>
 
-            <div class="pt-6 flex flex-col sm:flex-row items-center justify-between gap-2 text-xs text-white/45">
-                <p>&copy; 2026 Diar Salem. <span data-i18n="footer_rights">Tous droits réservés.</span></p>
-                <p>Djerba, Tunisie</p>
+            <div class="pt-6 flex flex-col sm:flex-row items-center justify-between gap-3 text-xs text-white/45">
+                <p>&copy; 2026 <span data-i18n="brand_full">Diar Salem</span>. <span data-i18n="footer_rights">Tous droits réservés.</span></p>
+                <p data-i18n="footer_loc">Mezraia, Djerba, Tunisie</p>
             </div>
         </div>
     </footer>
@@ -1017,9 +1243,9 @@
     </button>
 
     <!-- ==================== POP-UP PHOTO LIGHTBOX WITH CLOSE ICON ==================== -->
-    <div id="lightbox" class="fixed inset-0 z-[100] bg-cypress/95 backdrop-blur-xl hidden flex-col items-center justify-center px-4 sm:px-8" role="dialog" aria-modal="true" aria-label="Visionneuse photo">
+    <div id="lightbox" class="fixed inset-0 z-[100] bg-cypress/95 backdrop-blur-xl hidden flex-col items-center justify-center px-4 sm:px-8 pt-[env(safe-area-inset-top)] pb-[env(safe-area-inset-bottom)]" role="dialog" aria-modal="true" aria-label="Visionneuse photo">
         <!-- Top Bar: Counter & Prominent Close Icon -->
-        <div class="w-full max-w-4xl flex items-center justify-between text-white mb-3">
+        <div class="w-full max-w-4xl flex items-center justify-between text-white my-3">
             <span id="lightboxCounter" class="text-xs font-semibold tracking-[0.2em] uppercase text-white/75 bg-white/10 px-3 py-1 rounded-full">1 / 10</span>
             <button id="lightboxClose" type="button" aria-label="Fermer" class="w-10 h-10 rounded-full bg-white/15 hover:bg-terracotta border border-white/25 text-white flex items-center justify-center text-lg transition-colors cursor-pointer">
                 <i class="fas fa-times"></i>
@@ -1032,7 +1258,7 @@
                 <i class="fas fa-chevron-left text-xs sm:text-sm"></i>
             </button>
 
-            <img id="lightboxImg" src="" alt="" class="max-h-[72vh] max-w-full rounded-2xl object-contain shadow-2xl select-none">
+            <img id="lightboxImg" src="" alt="" class="max-h-[70dvh] max-w-full rounded-2xl object-contain shadow-2xl select-none">
 
             <button id="lightboxNext" type="button" aria-label="Suivant" class="absolute right-1 sm:right-0 z-10 w-9 h-9 sm:w-11 sm:h-11 rounded-full bg-cypress/75 hover:bg-terracotta border border-white/20 text-white flex items-center justify-center transition-colors cursor-pointer">
                 <i class="fas fa-chevron-right text-xs sm:text-sm"></i>
@@ -1054,31 +1280,36 @@
             /* ==================== 1. TRANSLATIONS (FR / EN / AR) ==================== */
             const T = {
                 fr: {
+                    page_title: 'Diar Salem – Villas de Luxe à Mezraia, Djerba',
+                    brand_1: 'Diar',
+                    brand_2: 'Salem',
+                    brand_full: 'Diar Salem',
+                    brand_sub_ar: 'Djerba',
                     nav_home: 'Accueil',
                     nav_about: 'À propos',
                     nav_gallery: 'Galerie',
                     nav_features: 'Équipements',
                     nav_location: 'Localisation',
-                    nav_contact: 'Contact',
+                    nav_contact: 'Réserver',
                     drawer_lang: 'Langue',
                     drawer_cta: 'Réserver votre séjour',
-                    hero_badge: 'Djerba, Tunisie',
+                    hero_badge: 'Mezraia, Djerba, Tunisie',
                     hero_title_1: 'Bienvenue à',
-                    hero_desc: "Votre résidence de vacances à Djerba. 6 villas de luxe avec piscine privée, au cœur de l'île aux mille charmes.",
+                    hero_desc: "Votre résidence de vacances à Mezraia, Djerba. 6 villas de luxe avec piscine privée, au cœur de l'île aux mille charmes.",
                     hero_cta: 'Découvrir',
-                    hero_contact: 'Nous contacter',
+                    hero_contact: 'Réserver',
                     stat_villas: 'Villas Privées',
-                    stat_villas_sub: 'Résidence à Djerba',
+                    stat_villas_sub: 'Mezraia, Djerba',
                     stat_clean: 'Nettoyage Complet',
                     stat_clean_sub: 'Avant chaque séjour',
                     stat_maint: 'Entretien Inclus',
                     stat_maint_sub: 'Piscine & jardin',
-                    stat_wifi: 'Wi-Fi Rechargeable',
-                    stat_wifi_sub: 'Recharge à la demande',
+                    stat_wifi: 'Wi-Fi Illimité',
+                    stat_wifi_sub: 'Connexion haut débit incluse',
                     about_subtitle: "L'Expérience",
                     about_title: "L'élégance méditerranéenne au cœur de Djerba",
                     about_badge_card: 'Art de vivre',
-                    about_desc_1: "Diar Salem est une résidence de vacances composée de 6 villas de standing, située sur la magnifique île de Djerba. Inspirées du style méditerranéen et du charme djerbien, nos villas vous offrent un cadre idéal pour des vacances en famille ou entre amis.",
+                    about_desc_1: "Diar Salem est une résidence de vacances composée de 6 villas de standing, située à Mezraia sur la magnifique île de Djerba. Inspirées du style méditerranéen et du charme djerbien, nos villas vous offrent un cadre idéal pour des vacances en famille ou entre amis.",
                     about_desc_2: "Chaque villa dispose de 2 chambres spacieuses, une piscine privée avec cascade, un espace barbecue, une terrasse avec salon extérieur, un garage, et une cuisine entièrement équipée.",
                     about_h_1: 'Piscine privée avec cascade',
                     about_h_2: '2 chambres spacieuses',
@@ -1131,17 +1362,17 @@
                     feat_tanning_desc: 'Transats pour se détendre au soleil',
                     feat_ac: 'Climatisation',
                     feat_ac_desc: 'Climatisation dans toutes les pièces',
-                    feat_wifi: 'Wi-Fi Rechargeable',
-                    feat_wifi_desc: 'Box Wi-Fi rechargeable selon vos besoins',
+                    feat_wifi: 'Wi-Fi Illimité',
+                    feat_wifi_desc: 'Connexion Wi-Fi illimitée et gratuite',
                     feat_terrace: 'Terrasse',
                     feat_terrace_desc: 'Grande terrasse pour vos soirées',
                     feat_security: 'Sécurité 24h/24',
                     feat_security_desc: 'Résidence sécurisée 24h/24',
                     location_subtitle: 'Localisation',
                     location_title: 'Où nous trouver',
-                    location_heading: 'Diar Salem – Djerba, Tunisie',
+                    location_heading: 'Diar Salem – Mezraia, Djerba, Tunisie',
                     location_address_label: 'Point de rendez-vous',
-                    location_address: "Djerba, Medenine, Tunisie — Notre agent vous accueillera à ce point et vous guidera jusqu'aux villas.",
+                    location_address: "Mezraia, Djerba, Tunisie — Notre agent vous accueillera à ce point et vous guidera jusqu'aux villas.",
                     location_directions_label: 'Itinéraire',
                     location_directions: 'Ouvrir dans Google Maps ↗',
                     map_open_gmaps: 'Google Maps',
@@ -1152,47 +1383,64 @@
                     location_beach: 'À proximité des plus belles plages de Djerba',
                     location_culture_label: 'Culture',
                     location_culture: 'Houmt Souk, Synagogue de la Ghriba, Musée de Guellala',
-                    contact_subtitle: 'Contact',
+                    contact_subtitle: 'Réserver',
                     contact_title: 'Réservez votre séjour',
-                    contact_desc: 'Contactez notre agence immobilière pour réserver votre villa. Nous sommes disponibles par WhatsApp, Email ou Messenger.',
-                    booking_title: 'Demande rapide via WhatsApp',
+                    contact_desc: 'Remplissez le formulaire ci-dessous ou contactez-nous directement par WhatsApp, Instagram, Email ou Messenger.',
+                    booking_title: 'Formulaire de demande de réservation',
+                    booking_sub: 'Remplissez vos informations, notre équipe vous contactera pour confirmer.',
                     booking_fast: 'Réponse rapide',
-                    booking_checkin: 'Arrivée',
-                    booking_checkout: 'Départ',
-                    booking_guests: 'Pers.',
-                    booking_btn: 'Réserver',
+                    booking_name: 'Nom complet *',
+                    booking_checkin: "Date d'arrivée *",
+                    booking_checkout: 'Date de départ *',
+                    booking_guests: 'Voyageurs *',
+                    booking_channel_label: 'Comment souhaitez-vous être contacté ? *',
+                    booking_phone: 'Téléphone / WhatsApp *',
+                    booking_email: 'Adresse Email',
+                    booking_notes: 'Remarques / Demandes spéciales',
+                    booking_btn: 'Envoyer la demande',
                     booking_invalid_dates: "La date de départ doit être postérieure à la date d'arrivée.",
-                    footer_desc: "Villas de luxe avec piscine privée à Djerba, Tunisie. Un séjour méditerranéen d'exception.",
+                    booking_need_email: 'Veuillez saisir votre adresse email pour être contacté par Email.',
+                    booking_done_title: 'Votre demande est enregistrée !',
+                    booking_done_wa: 'Tout est prêt ! Veuillez patienter : notre agent vous contactera très prochainement sur WhatsApp au {contact} pour confirmer tous les détails de votre séjour.',
+                    booking_done_email: 'Tout est prêt ! Veuillez patienter : notre agent vous contactera très prochainement par Email à {contact} pour confirmer tous les détails de votre séjour.',
+                    booking_new_btn: 'Faire une autre demande',
+                    footer_desc: "Villas de luxe avec piscine privée à Mezraia, Djerba, Tunisie. Un séjour méditerranéen d'exception.",
                     footer_links: 'Liens rapides',
                     footer_contact: 'Contact',
-                    footer_rights: 'Tous droits réservés.'
+                    footer_rights: 'Tous droits réservés.',
+                    footer_loc: 'Mezraia, Djerba, Tunisie'
                 },
                 en: {
+                    page_title: 'Diar Salem – Luxury Villas in Mezraia, Djerba',
+                    brand_1: 'Diar',
+                    brand_2: 'Salem',
+                    brand_full: 'Diar Salem',
+                    brand_sub_ar: 'Djerba',
                     nav_home: 'Home',
                     nav_about: 'About',
                     nav_gallery: 'Gallery',
                     nav_features: 'Amenities',
                     nav_location: 'Location',
-                    nav_contact: 'Contact',
+                    nav_contact: 'Book',
                     drawer_lang: 'Language',
                     drawer_cta: 'Book your stay',
-                    hero_badge: 'Djerba, Tunisia',
+                    hero_badge: 'Mezraia, Djerba, Tunisia',
                     hero_title_1: 'Welcome to',
-                    hero_desc: 'Your holiday residence in Djerba. 6 luxury villas with private pools, in the heart of the island of a thousand charms.',
+                    hero_desc: 'Your holiday residence in Mezraia, Djerba. 6 luxury villas with private pools, in the heart of the island of a thousand charms.',
                     hero_cta: 'Explore',
-                    hero_contact: 'Contact Us',
+                    hero_contact: 'Book Now',
                     stat_villas: 'Private Villas',
-                    stat_villas_sub: 'Djerba residence',
+                    stat_villas_sub: 'Mezraia, Djerba',
                     stat_clean: 'Full Cleaning',
                     stat_clean_sub: 'Before every stay',
                     stat_maint: 'Maintenance Included',
                     stat_maint_sub: 'Pool & garden care',
-                    stat_wifi: 'Rechargeable Wi-Fi',
-                    stat_wifi_sub: 'Top-up on demand',
+                    stat_wifi: 'Unlimited Wi-Fi',
+                    stat_wifi_sub: 'High-speed Wi-Fi included',
                     about_subtitle: 'The Experience',
                     about_title: 'Mediterranean elegance in the heart of Djerba',
                     about_badge_card: 'Art of living',
-                    about_desc_1: 'Diar Salem is a holiday residence made up of 6 upscale villas, located on the beautiful island of Djerba. Inspired by Mediterranean style and Djerbian charm, our villas offer the ideal setting for holidays with family or friends.',
+                    about_desc_1: 'Diar Salem is a holiday residence made up of 6 upscale villas, located in Mezraia on the beautiful island of Djerba. Inspired by Mediterranean style and Djerbian charm, our villas offer the ideal setting for holidays with family or friends.',
                     about_desc_2: 'Each villa features 2 spacious bedrooms, a private pool with waterfall, a barbecue area, a terrace with outdoor lounge, a garage, and a fully equipped kitchen.',
                     about_h_1: 'Private pool with waterfall',
                     about_h_2: '2 spacious bedrooms',
@@ -1245,17 +1493,17 @@
                     feat_tanning_desc: 'Tanning chairs to relax in the sun',
                     feat_ac: 'Air Conditioning',
                     feat_ac_desc: 'Air conditioning in every room',
-                    feat_wifi: 'Rechargeable Wi-Fi',
-                    feat_wifi_desc: 'Rechargeable Wi-Fi box available on demand',
+                    feat_wifi: 'Unlimited Wi-Fi',
+                    feat_wifi_desc: 'Free unlimited high-speed Wi-Fi',
                     feat_terrace: 'Terrace',
                     feat_terrace_desc: 'Spacious terrace for your evenings',
                     feat_security: '24/7 Security',
                     feat_security_desc: '24/7 secured residence',
                     location_subtitle: 'Location',
                     location_title: 'How to find us',
-                    location_heading: 'Diar Salem – Djerba, Tunisia',
+                    location_heading: 'Diar Salem – Mezraia, Djerba, Tunisia',
                     location_address_label: 'Meeting point',
-                    location_address: 'Djerba, Medenine, Tunisia — Our agent will greet you at this point and guide you to the villas.',
+                    location_address: 'Mezraia, Djerba, Tunisia — Our agent will greet you at this point and guide you to the villas.',
                     location_directions_label: 'Directions',
                     location_directions: 'Open in Google Maps ↗',
                     map_open_gmaps: 'Google Maps',
@@ -1266,47 +1514,64 @@
                     location_beach: "Close to Djerba's most beautiful beaches",
                     location_culture_label: 'Culture',
                     location_culture: 'Houmt Souk, El Ghriba Synagogue, Guellala Museum',
-                    contact_subtitle: 'Contact',
+                    contact_subtitle: 'Book',
                     contact_title: 'Book your stay',
-                    contact_desc: 'Contact our real estate agency to book your villa. We are available via WhatsApp, Email, or Messenger.',
-                    booking_title: 'Quick WhatsApp Inquiry',
+                    contact_desc: 'Fill out the request form below or reach us directly via WhatsApp, Instagram, Email, or Messenger.',
+                    booking_title: 'Reservation Request Form',
+                    booking_sub: 'Fill in your stay details and our team will contact you to confirm.',
                     booking_fast: 'Fast reply',
-                    booking_checkin: 'Check-in',
-                    booking_checkout: 'Check-out',
-                    booking_guests: 'Guests',
-                    booking_btn: 'Book now',
+                    booking_name: 'Full Name *',
+                    booking_checkin: 'Check-in Date *',
+                    booking_checkout: 'Check-out Date *',
+                    booking_guests: 'Guests *',
+                    booking_channel_label: 'How would you like to be contacted? *',
+                    booking_phone: 'Phone / WhatsApp *',
+                    booking_email: 'Email Address',
+                    booking_notes: 'Notes / Special Requests',
+                    booking_btn: 'Send Request',
                     booking_invalid_dates: 'Check-out date must be after the check-in date.',
-                    footer_desc: 'Luxury villas with private pool in Djerba, Tunisia. An exceptional Mediterranean experience.',
+                    booking_need_email: 'Please enter your email address to be contacted via Email.',
+                    booking_done_title: "You're all set!",
+                    booking_done_wa: 'Your request has been received. Please wait for our agent to contact you via WhatsApp at {contact} to confirm all details of your stay.',
+                    booking_done_email: 'Your request has been received. Please wait for our agent to contact you via Email at {contact} to confirm all details of your stay.',
+                    booking_new_btn: 'Submit another request',
+                    footer_desc: 'Luxury villas with private pool in Mezraia, Djerba, Tunisia. An exceptional Mediterranean experience.',
                     footer_links: 'Quick Links',
                     footer_contact: 'Contact',
-                    footer_rights: 'All rights reserved.'
+                    footer_rights: 'All rights reserved.',
+                    footer_loc: 'Mezraia, Djerba, Tunisia'
                 },
                 ar: {
+                    page_title: 'ديار سالم – فيلات فاخرة في مزراية، جربة',
+                    brand_1: 'ديار',
+                    brand_2: 'سالم',
+                    brand_full: 'ديار سالم',
+                    brand_sub_ar: 'جربة',
                     nav_home: 'الرئيسية',
                     nav_about: 'من نحن',
                     nav_gallery: 'معرض الصور',
                     nav_features: 'المرافق',
                     nav_location: 'الموقع',
-                    nav_contact: 'اتصل بنا',
+                    nav_contact: 'احجز',
                     drawer_lang: 'اللغة',
                     drawer_cta: 'احجز إقامتك',
-                    hero_badge: 'جربة، تونس',
+                    hero_badge: 'مزراية، جربة، تونس',
                     hero_title_1: 'مرحباً بكم في',
-                    hero_desc: 'إقامتكم لقضاء العطلات في جربة. 6 فيلات فاخرة مع مسابح خاصة، في قلب جزيرة الألف سحر.',
+                    hero_desc: 'إقامتكم لقضاء العطلات في مزراية، جربة. 6 فيلات فاخرة مع مسابح خاصة، في قلب جزيرة الألف سحر.',
                     hero_cta: 'اكتشف',
-                    hero_contact: 'تواصل معنا',
+                    hero_contact: 'احجز الآن',
                     stat_villas: 'فيلات خاصة',
-                    stat_villas_sub: 'إقامة في جربة',
+                    stat_villas_sub: 'مزراية، جربة',
                     stat_clean: 'تنظيف شامل',
                     stat_clean_sub: 'قبل كل إقامة',
                     stat_maint: 'صيانة مستمرة',
                     stat_maint_sub: 'للمسبح والحديقة',
-                    stat_wifi: 'واي فاي قابل للشحن',
-                    stat_wifi_sub: 'شحن حسب الطلب',
+                    stat_wifi: 'واي فاي غير محدود',
+                    stat_wifi_sub: 'إنترنت عالي السرعة مجاني',
                     about_subtitle: 'التجربة',
                     about_title: 'الأناقة المتوسطية في قلب جربة',
                     about_badge_card: 'فن العيش',
-                    about_desc_1: 'ديار سالم هي إقامة لقضاء العطلات تتكون من 6 فيلات فاخرة، تقع في جزيرة جربة الساحرة. مستوحاة من الطراز المتوسطي وسحر جربة، توفر لكم فيلاتنا الإطار المثالي لقضاء عطلة مع العائلة أو الأصدقاء.',
+                    about_desc_1: 'ديار سالم هي إقامة لقضاء العطلات تتكون من 6 فيلات فاخرة، تقع في مزراية بجزيرة جربة الساحرة. مستوحاة من الطراز المتوسطي وسحر جربة، توفر لكم فيلاتنا الإطار المثالي لقضاء عطلة مع العائلة أو الأصدقاء.',
                     about_desc_2: 'تتميز كل فيلا بغرفتي نوم واسعتين ومسبح خاص مع شلال ومنطقة شواء وشرفة مع صالون خارجي ومرآب ومطبخ مجهز بالكامل.',
                     about_h_1: 'مسبح خاص مع شلال',
                     about_h_2: 'غرفتا نوم واسعتان',
@@ -1359,17 +1624,17 @@
                     feat_tanning_desc: 'كراسي استرخاء تحت أشعة الشمس',
                     feat_ac: 'تكييف الهواء',
                     feat_ac_desc: 'تكييف هواء في جميع الغرف',
-                    feat_wifi: 'واي فاي قابل للشحن',
-                    feat_wifi_desc: 'جهاز واي فاي قابل للشحن حسب احتياجكم',
+                    feat_wifi: 'واي فاي غير محدود',
+                    feat_wifi_desc: 'إنترنت واي فاي مجاني وغير محدود',
                     feat_terrace: 'شرفة',
                     feat_terrace_desc: 'شرفة واسعة لأمسياتكم',
                     feat_security: 'الأمن 24/7',
                     feat_security_desc: 'إقامة مؤمنة على مدار الساعة',
                     location_subtitle: 'الموقع',
                     location_title: 'أين تجدوننا',
-                    location_heading: 'ديار سالم – جربة، تونس',
+                    location_heading: 'ديار سالم – مزراية، جربة، تونس',
                     location_address_label: 'نقطة الالتقاء',
-                    location_address: 'جربة، مدنين، تونس — سيستقبلكم وكيلنا في هذه النقطة ويرشدكم إلى الفيلات.',
+                    location_address: 'مزراية، جربة، تونس — سيستقبلكم وكيلنا في هذه النقطة ويرشدكم إلى الفيلات.',
                     location_directions_label: 'الاتجاهات',
                     location_directions: 'فتح في خرائط جوجل ↗',
                     map_open_gmaps: 'خرائط جوجل',
@@ -1380,104 +1645,78 @@
                     location_beach: 'بالقرب من أجمل شواطئ جربة',
                     location_culture_label: 'الثقافة',
                     location_culture: 'حومة السوق، كنيس الغريبة، متحف قلالة',
-                    contact_subtitle: 'التواصل',
+                    contact_subtitle: 'الحجز',
                     contact_title: 'احجزوا إقامتكم',
-                    contact_desc: 'تواصلوا مع وكالتنا العقارية لحجز فيلتكم. نحن متاحون عبر واتساب أو البريد الإلكتروني أو ماسنجر.',
-                    booking_title: 'طلب حجز سريع عبر واتساب',
+                    contact_desc: 'املؤوا استمارة الحجز أدناه أو تواصلوا معنا مباشرة عبر واتساب أو إنستغرام أو البريد الإلكتروني أو ماسنجر.',
+                    booking_title: 'استمارة طلب الحجز',
+                    booking_sub: 'أدخلوا بيانات إقامتكم وسيتواصل معكم فريقنا لتأكيد الحجز.',
                     booking_fast: 'رد سريع',
-                    booking_checkin: 'الوصول',
-                    booking_checkout: 'المغادرة',
-                    booking_guests: 'ضيوف',
-                    booking_btn: 'احجز الآن',
+                    booking_name: 'الاسم الكامل *',
+                    booking_checkin: 'تاريخ الوصول *',
+                    booking_checkout: 'تاريخ المغادرة *',
+                    booking_guests: 'عدد الضيوف *',
+                    booking_channel_label: 'كيف تفضلون أن نتواصل معكم؟ *',
+                    booking_phone: 'رقم الهاتف / واتساب *',
+                    booking_email: 'البريد الإلكتروني',
+                    booking_notes: 'ملاحظات أو طلبات خاصة',
+                    booking_btn: 'إرسال الطلب',
                     booking_invalid_dates: 'يجب أن يكون تاريخ المغادرة بعد تاريخ الوصول.',
-                    footer_desc: 'فيلات فاخرة مع مسبح خاص في جربة، تونس. تجربة متوسطية استثنائية.',
+                    booking_need_email: 'يرجى إدخال بريدكم الإلكتروني للتواصل عبر البريد.',
+                    booking_done_title: 'تم إرسال طلبك بنجاح!',
+                    booking_done_wa: 'كل شيء جاهز! يرجى الانتظار، سيتواصل معك وكيل ديار سالم قريباً عبر واتساب على الرقم {contact} لتأكيد كافة تفاصيل إقامتك.',
+                    booking_done_email: 'كل شيء جاهز! يرجى الانتظار، سيتواصل معك وكيل ديار سالم قريباً عبر البريد الإلكتروني {contact} لتأكيد كافة تفاصيل إقامتك.',
+                    booking_new_btn: 'إرسال طلب آخر',
+                    footer_desc: 'فيلات فاخرة مع مسبح خاص في مزراية، جربة، تونس. تجربة متوسطية استثنائية.',
                     footer_links: 'روابط سريعة',
                     footer_contact: 'التواصل',
-                    footer_rights: 'جميع الحقوق محفوظة.'
+                    footer_rights: 'جميع الحقوق محفوظة.',
+                    footer_loc: 'مزراية، جربة، تونس'
                 }
             };
 
+            /* ==================== 2. LANGUAGE SWITCHER & NAVBAR SCROLL ==================== */
             let currentLang = 'fr';
+            const navbar = document.getElementById('navbar');
+            const backToTop = document.getElementById('backToTop');
+            const langBtns = document.querySelectorAll('.lang-btn');
 
             function setLanguage(lang) {
-                if (!T[lang]) return;
-                currentLang = lang;
-                const html = document.documentElement;
-                html.setAttribute('lang', lang);
-                html.setAttribute('dir', lang === 'ar' ? 'rtl' : 'ltr');
+                currentLang = T[lang] ? lang : 'fr';
+                const dict = T[currentLang];
+                document.documentElement.lang = currentLang;
+                document.documentElement.dir = currentLang === 'ar' ? 'rtl' : 'ltr';
+                if (dict.page_title) document.title = dict.page_title;
 
                 document.querySelectorAll('[data-i18n]').forEach(function(el) {
                     const key = el.getAttribute('data-i18n');
-                    if (T[lang][key]) {
-                        el.textContent = T[lang][key];
-                    }
+                    if (dict[key]) el.textContent = dict[key];
                 });
 
-                document.querySelectorAll('.lang-btn').forEach(function(btn) {
-                    btn.classList.toggle('active', btn.getAttribute('data-lang') === lang);
+                langBtns.forEach(function(btn) {
+                    btn.classList.toggle('active', btn.getAttribute('data-lang') === currentLang);
                 });
 
-                if (typeof updateDesktopGridLimit === 'function') {
-                    updateDesktopGridLimit();
-                }
-
-                try {
-                    localStorage.setItem('diar-salem-lang', lang);
-                } catch (e) {}
+                if (typeof updateDesktopGridLimit === 'function') updateDesktopGridLimit();
             }
 
-            document.querySelectorAll('.lang-btn').forEach(function(btn) {
+            langBtns.forEach(function(btn) {
                 btn.addEventListener('click', function() {
                     setLanguage(this.getAttribute('data-lang'));
                 });
             });
 
-            try {
-                const savedLang = localStorage.getItem('diar-salem-lang');
-                if (savedLang && T[savedLang]) setLanguage(savedLang);
-            } catch (e) {}
-
-            /* ==================== 2. NAVBAR & BACK TO TOP ==================== */
-            const navbar = document.getElementById('navbar');
-            const navSentinel = document.getElementById('navSentinel');
-            const backToTop = document.getElementById('backToTop');
-
-            function updateNavbarState(isScrolled) {
-                if (!navbar) return;
-                navbar.classList.toggle('is-scrolled', isScrolled);
-            }
-
-            function handleScroll() {
-                const scrollY = Math.max(
-                    window.scrollY || 0,
-                    document.documentElement ? document.documentElement.scrollTop : 0,
-                    document.body ? document.body.scrollTop : 0
-                );
-                updateNavbarState(scrollY > 30);
-
+            function updateScrollUI() {
+                const y = window.scrollY || window.pageYOffset || 0;
+                if (navbar) navbar.classList.toggle('is-scrolled', y > 32);
                 if (backToTop) {
-                    const showTop = scrollY > 400;
-                    backToTop.classList.toggle('opacity-100', showTop);
-                    backToTop.classList.toggle('pointer-events-auto', showTop);
-                    backToTop.classList.toggle('translate-y-0', showTop);
-                    backToTop.classList.toggle('opacity-0', !showTop);
-                    backToTop.classList.toggle('pointer-events-none', !showTop);
-                    backToTop.classList.toggle('translate-y-4', !showTop);
+                    const show = y > 420;
+                    backToTop.classList.toggle('opacity-0', !show);
+                    backToTop.classList.toggle('pointer-events-none', !show);
+                    backToTop.classList.toggle('translate-y-4', !show);
                 }
             }
-
-            window.addEventListener('scroll', handleScroll, { passive: true });
-            document.addEventListener('scroll', handleScroll, { passive: true });
-            handleScroll();
-
-            if ('IntersectionObserver' in window && navSentinel) {
-                const navObserver = new IntersectionObserver(function(entries) {
-                    entries.forEach(function(entry) {
-                        updateNavbarState(!entry.isIntersecting);
-                    });
-                }, { threshold: 0 });
-                navObserver.observe(navSentinel);
-            }
+            window.addEventListener('scroll', updateScrollUI, { passive: true });
+            updateScrollUI();
 
             if (backToTop) {
                 backToTop.addEventListener('click', function() {
@@ -1888,11 +2127,19 @@
                 if (e.key === 'ArrowRight') stepLightbox(currentLang === 'ar' ? -1 : 1);
             });
 
-            /* ==================== 6. QUICK WHATSAPP BOOKING HELPER ==================== */
+            /* ==================== 6. WEBSITE AGENT RESERVATION FORM ==================== */
             const bookingForm = document.getElementById('bookingForm');
+            const bookingSuccessCard = document.getElementById('bookingSuccessCard');
+            const bookingDoneMessage = document.getElementById('bookingDoneMessage');
+            const bookingDoneSummary = document.getElementById('bookingDoneSummary');
+            const bookingNewRequestBtn = document.getElementById('bookingNewRequestBtn');
+            const guestFullName = document.getElementById('guestFullName');
             const checkinInput = document.getElementById('checkinDate');
             const checkoutInput = document.getElementById('checkoutDate');
             const guestsSelect = document.getElementById('guestsCount');
+            const guestPhone = document.getElementById('guestPhone');
+            const guestEmail = document.getElementById('guestEmail');
+            const guestNotes = document.getElementById('guestNotes');
             const bookingNotice = document.getElementById('bookingNotice');
 
             try {
@@ -1901,48 +2148,122 @@
                 if (checkoutInput) checkoutInput.setAttribute('min', todayStr);
             } catch (e) {}
 
+            document.querySelectorAll('input[name="contactMethod"]').forEach(function(radio) {
+                radio.addEventListener('change', function() {
+                    if (guestEmail) {
+                        guestEmail.required = (this.value === 'email');
+                    }
+                });
+            });
+
+            function persistReservationLocally(payload) {
+                try {
+                    const key = 'diar_salem_staff_state_v2';
+                    const raw = localStorage.getItem(key);
+                    const state = raw ? JSON.parse(raw) : {
+                        staffMembers: [
+                            { id: 'staff-yasser', name: 'Yasser', role: 'Manager', pin: '' },
+                            { id: 'staff-dorra', name: 'Dorra', role: 'Social Media', pin: '' }
+                        ],
+                        bookings: [],
+                        feedbacks: []
+                    };
+                    if (!Array.isArray(state.bookings)) state.bookings = [];
+                    state.bookings.push({ id: 'web-' + Date.now(), ...payload });
+                    state.bookings.sort(function(a, b) { return a.checkIn.localeCompare(b.checkIn); });
+                    localStorage.setItem(key, JSON.stringify(state));
+                } catch (e) {}
+            }
+
             if (bookingForm) {
-                bookingForm.addEventListener('submit', function(e) {
+                bookingForm.addEventListener('submit', async function(e) {
                     e.preventDefault();
+                    const dict = T[currentLang] || T.fr;
+                    const clientName = guestFullName ? guestFullName.value.trim() : '';
                     const checkin = checkinInput ? checkinInput.value : '';
                     const checkout = checkoutInput ? checkoutInput.value : '';
                     const guests = guestsSelect ? guestsSelect.value : '4';
+                    const contactMethod = (document.querySelector('input[name="contactMethod"]:checked') || {}).value || 'whatsapp';
+                    const phone = guestPhone ? guestPhone.value.trim() : '';
+                    const email = guestEmail ? guestEmail.value.trim() : '';
+                    const notes = guestNotes ? guestNotes.value.trim() : '';
 
                     if (bookingNotice) {
                         bookingNotice.classList.add('hidden');
                         bookingNotice.textContent = '';
                     }
 
-                    if (checkin && checkout && checkout <= checkin) {
+                    if (!checkin || !checkout || checkout <= checkin) {
                         if (bookingNotice) {
-                            bookingNotice.textContent = (T[currentLang] && T[currentLang].booking_invalid_dates) || 'Invalid dates.';
+                            bookingNotice.textContent = dict.booking_invalid_dates || 'Invalid dates.';
                             bookingNotice.classList.remove('hidden');
                         }
                         return;
                     }
 
-                    let message = '';
-                    if (currentLang === 'ar') {
-                        message = 'مرحباً، أود الاستفسار عن حجز فيلا في ديار سالم (جربة).';
-                        if (checkin) message += '\nتاريخ الوصول: ' + checkin;
-                        if (checkout) message += '\nتاريخ المغادرة: ' + checkout;
-                        message += '\nعدد الضيوف: ' + guests;
-                    } else if (currentLang === 'en') {
-                        message = 'Hello, I would like to inquire about booking a villa at Diar Salem (Djerba).';
-                        if (checkin) message += '\nCheck-in: ' + checkin;
-                        if (checkout) message += '\nCheck-out: ' + checkout;
-                        message += '\nGuests: ' + guests;
-                    } else {
-                        message = 'Bonjour, je souhaite réserver une villa à Diar Salem (Djerba).';
-                        if (checkin) message += '\nArrivée : ' + checkin;
-                        if (checkout) message += '\nDépart : ' + checkout;
-                        message += '\nVoyageurs : ' + guests;
+                    if (contactMethod === 'email' && !email) {
+                        if (bookingNotice) {
+                            bookingNotice.textContent = dict.booking_need_email || 'Email required.';
+                            bookingNotice.classList.remove('hidden');
+                        }
+                        return;
                     }
 
-                    const waUrl = 'https://wa.me/216XXXXXXXX?text=' + encodeURIComponent(message);
-                    window.open(waUrl, '_blank', 'noopener');
+                    const payload = {
+                        clientName: clientName,
+                        phone: phone,
+                        email: email,
+                        contactMethod: contactMethod,
+                        checkIn: checkin,
+                        checkOut: checkout,
+                        guests: Number(guests) || 4,
+                        notes: notes,
+                        source: 'website',
+                        staffId: 'website-agent',
+                        staffName: 'Diar Salem Web',
+                        status: 'web_request',
+                        assignedVilla: null,
+                        optimizationNote: '',
+                        createdAt: Date.now()
+                    };
+
+                    persistReservationLocally(payload);
+                    if (typeof window.__submitWebBookingToCloud === 'function') {
+                        try {
+                            await window.__submitWebBookingToCloud(payload);
+                        } catch (err) {}
+                    }
+
+                    const chosenContact = contactMethod === 'email' ? email : phone;
+                    const msgTemplate = contactMethod === 'email' ? dict.booking_done_email : dict.booking_done_wa;
+                    if (bookingDoneMessage) {
+                        bookingDoneMessage.textContent = (msgTemplate || '').replace('{contact}', chosenContact);
+                    }
+
+                    if (bookingDoneSummary) {
+                        const chLabel = contactMethod === 'email' ? 'Email' : 'WhatsApp';
+                        bookingDoneSummary.innerHTML =
+                            '<div class="flex justify-between gap-2"><span class="text-white/55">' + (dict.booking_name || 'Nom').replace(' *', '') + ' :</span><strong class="text-white">' + clientName + '</strong></div>' +
+                            '<div class="flex justify-between gap-2"><span class="text-white/55">' + (dict.booking_checkin || 'Arrivée').replace(' *', '') + ' → ' + (dict.booking_checkout || 'Départ').replace(' *', '') + ' :</span><strong class="text-white">' + checkin + ' → ' + checkout + '</strong></div>' +
+                            '<div class="flex justify-between gap-2"><span class="text-white/55">' + (dict.booking_guests || 'Voyageurs').replace(' *', '') + ' :</span><strong class="text-white">' + guests + '</strong></div>' +
+                            '<div class="flex justify-between gap-2"><span class="text-white/55">' + chLabel + ' :</span><strong class="text-terracotta">' + chosenContact + '</strong></div>';
+                    }
+
+                    bookingForm.classList.add('hidden');
+                    if (bookingSuccessCard) bookingSuccessCard.classList.remove('hidden');
                 });
             }
+
+            if (bookingNewRequestBtn && bookingForm && bookingSuccessCard) {
+                bookingNewRequestBtn.addEventListener('click', function() {
+                    bookingForm.reset();
+                    if (guestEmail) guestEmail.required = false;
+                    bookingSuccessCard.classList.add('hidden');
+                    bookingForm.classList.remove('hidden');
+                });
+            }
+
+            setLanguage('fr');
 
             /* ==================== 7. SCROLL REVEAL ANIMATIONS ==================== */
             const revealEls = document.querySelectorAll('.reveal');
@@ -1975,6 +2296,39 @@
                 });
             });
         })();
+    </script>
+
+    <!-- Cloud Sync Bridge for Website Agent Reservations (No UI Link to Staff Portal) -->
+    <script type="module">
+        let cloudDb = null;
+        let cloudFs = null;
+        const appId = typeof __app_id !== 'undefined' ? __app_id : 'diar-salem-staff';
+
+        (async function initCloudBridge() {
+            try {
+                if (typeof __firebase_config !== 'undefined' && __firebase_config) {
+                    const [appMod, authMod, fsMod] = await Promise.all([
+                        import("https://www.gstatic.com/firebasejs/11.6.1/firebase-app.js"),
+                        import("https://www.gstatic.com/firebasejs/11.6.1/firebase-auth.js"),
+                        import("https://www.gstatic.com/firebasejs/11.6.1/firebase-firestore.js")
+                    ]);
+                    cloudFs = fsMod;
+                    const app = appMod.initializeApp(JSON.parse(__firebase_config));
+                    const auth = authMod.getAuth(app);
+                    cloudDb = fsMod.getFirestore(app);
+                    if (typeof __initial_auth_token !== 'undefined' && __initial_auth_token) {
+                        await authMod.signInWithCustomToken(auth, __initial_auth_token);
+                    } else {
+                        await authMod.signInAnonymously(auth);
+                    }
+                }
+            } catch (e) {}
+        })();
+
+        window.__submitWebBookingToCloud = async function(payload) {
+            if (!cloudDb || !cloudFs) return;
+            await cloudFs.addDoc(cloudFs.collection(cloudDb, 'artifacts', appId, 'public', 'data', 'staff_bookings'), payload);
+        };
     </script>
 </body>
 </html>
