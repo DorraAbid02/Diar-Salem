@@ -1400,6 +1400,7 @@
                     booking_btn: 'Envoyer la demande',
                     booking_invalid_dates: "La date de départ doit être postérieure à la date d'arrivée.",
                     booking_need_email: 'Veuillez saisir votre adresse email pour être contacté par Email.',
+                    booking_save_error: "Votre demande n'a pas pu être envoyée. Vérifiez votre connexion et réessayez.",
                     booking_done_title: 'Votre demande est enregistrée !',
                     booking_done_wa: 'Tout est prêt ! Veuillez patienter : notre agent vous contactera très prochainement sur WhatsApp au {contact} pour confirmer tous les détails de votre séjour.',
                     booking_done_email: 'Tout est prêt ! Veuillez patienter : notre agent vous contactera très prochainement par Email à {contact} pour confirmer tous les détails de votre séjour.',
@@ -1531,6 +1532,7 @@
                     booking_btn: 'Send Request',
                     booking_invalid_dates: 'Check-out date must be after the check-in date.',
                     booking_need_email: 'Please enter your email address to be contacted via Email.',
+                    booking_save_error: 'Your request could not be sent. Check your connection and try again.',
                     booking_done_title: "You're all set!",
                     booking_done_wa: 'Your request has been received. Please wait for our agent to contact you via WhatsApp at {contact} to confirm all details of your stay.',
                     booking_done_email: 'Your request has been received. Please wait for our agent to contact you via Email at {contact} to confirm all details of your stay.',
@@ -1662,6 +1664,7 @@
                     booking_btn: 'إرسال الطلب',
                     booking_invalid_dates: 'يجب أن يكون تاريخ المغادرة بعد تاريخ الوصول.',
                     booking_need_email: 'يرجى إدخال بريدكم الإلكتروني للتواصل عبر البريد.',
+                    booking_save_error: 'تعذر إرسال طلبك. تحقق من اتصالك بالإنترنت ثم حاول مجدداً.',
                     booking_done_title: 'تم إرسال طلبك بنجاح!',
                     booking_done_wa: 'كل شيء جاهز! يرجى الانتظار، سيتواصل معك وكيل ديار سالم قريباً عبر واتساب على الرقم {contact} لتأكيد كافة تفاصيل إقامتك.',
                     booking_done_email: 'كل شيء جاهز! يرجى الانتظار، سيتواصل معك وكيل ديار سالم قريباً عبر البريد الإلكتروني {contact} لتأكيد كافة تفاصيل إقامتك.',
@@ -2156,25 +2159,6 @@
                 });
             });
 
-            function persistReservationLocally(payload) {
-                try {
-                    const key = 'diar_salem_staff_state_v2';
-                    const raw = localStorage.getItem(key);
-                    const state = raw ? JSON.parse(raw) : {
-                        staffMembers: [
-                            { id: 'staff-yasser', name: 'Yasser', role: 'Manager', pin: '' },
-                            { id: 'staff-dorra', name: 'Dorra', role: 'Social Media', pin: '' }
-                        ],
-                        bookings: [],
-                        feedbacks: []
-                    };
-                    if (!Array.isArray(state.bookings)) state.bookings = [];
-                    state.bookings.push({ id: 'web-' + Date.now(), ...payload });
-                    state.bookings.sort(function(a, b) { return a.checkIn.localeCompare(b.checkIn); });
-                    localStorage.setItem(key, JSON.stringify(state));
-                } catch (e) {}
-            }
-
             if (bookingForm) {
                 bookingForm.addEventListener('submit', async function(e) {
                     e.preventDefault();
@@ -2218,20 +2202,33 @@
                         checkOut: checkout,
                         guests: Number(guests) || 4,
                         notes: notes,
-                        source: 'website',
+                        source: 'Site Web',
+                        agentId: 'diar-salem-web',
+                        agentName: 'Diar Salem Web',
                         staffId: 'website-agent',
                         staffName: 'Diar Salem Web',
                         status: 'web_request',
                         assignedVilla: null,
                         optimizationNote: '',
-                        createdAt: Date.now()
+                        createdAt: new Date().toISOString()
                     };
 
-                    persistReservationLocally(payload);
-                    if (typeof window.__submitWebBookingToCloud === 'function') {
-                        try {
-                            await window.__submitWebBookingToCloud(payload);
-                        } catch (err) {}
+                    const submitButton = document.getElementById('bookingSubmitBtn');
+                    if (submitButton) submitButton.disabled = true;
+                    try {
+                        if (typeof window.__submitWebBookingToCloud !== 'function') {
+                            throw new Error('Firestore is not ready.');
+                        }
+                        await window.__submitWebBookingToCloud(payload);
+                    } catch (err) {
+                        console.error('Unable to save the guest booking to Firestore:', err);
+                        if (bookingNotice) {
+                            bookingNotice.textContent = dict.booking_save_error || 'Unable to send your request. Please try again.';
+                            bookingNotice.classList.remove('hidden');
+                        }
+                        return;
+                    } finally {
+                        if (submitButton) submitButton.disabled = false;
                     }
 
                     const chosenContact = contactMethod === 'email' ? email : phone;
@@ -2298,36 +2295,28 @@
         })();
     </script>
 
-    <!-- Cloud Sync Bridge for Website Agent Reservations (No UI Link to Staff Portal) -->
+    <!-- Firebase Cloud Firestore -->
     <script type="module">
-        let cloudDb = null;
-        let cloudFs = null;
-        const appId = typeof __app_id !== 'undefined' ? __app_id : 'diar-salem-staff';
-
-        (async function initCloudBridge() {
-            try {
-                if (typeof __firebase_config !== 'undefined' && __firebase_config) {
-                    const [appMod, authMod, fsMod] = await Promise.all([
-                        import("https://www.gstatic.com/firebasejs/11.6.1/firebase-app.js"),
-                        import("https://www.gstatic.com/firebasejs/11.6.1/firebase-auth.js"),
-                        import("https://www.gstatic.com/firebasejs/11.6.1/firebase-firestore.js")
-                    ]);
-                    cloudFs = fsMod;
-                    const app = appMod.initializeApp(JSON.parse(__firebase_config));
-                    const auth = authMod.getAuth(app);
-                    cloudDb = fsMod.getFirestore(app);
-                    if (typeof __initial_auth_token !== 'undefined' && __initial_auth_token) {
-                        await authMod.signInWithCustomToken(auth, __initial_auth_token);
-                    } else {
-                        await authMod.signInAnonymously(auth);
-                    }
-                }
-            } catch (e) {}
-        })();
+        const firebaseConfig = {
+            apiKey: "AIzaSyBy1drBErbvP-xn9X8Vm5XjG4Q4RI6UJKY",
+            authDomain: "diar-salem.firebaseapp.com",
+            projectId: "diar-salem",
+            storageBucket: "diar-salem.firebasestorage.app",
+            messagingSenderId: "1078656967214",
+            appId: "1:1078656967214:web:6786df24fa27ccd307f5bf",
+            measurementId: "G-9P2E75C5JP"
+        };
+        const firebaseModules = Promise.all([
+            import("https://www.gstatic.com/firebasejs/13.4.0/firebase-app.js"),
+            import("https://www.gstatic.com/firebasejs/13.4.0/firebase-firestore.js")
+        ]).then(([appMod, firestoreMod]) => {
+            const app = appMod.initializeApp(firebaseConfig);
+            return { db: firestoreMod.getFirestore(app), firestoreMod };
+        });
 
         window.__submitWebBookingToCloud = async function(payload) {
-            if (!cloudDb || !cloudFs) return;
-            await cloudFs.addDoc(cloudFs.collection(cloudDb, 'artifacts', appId, 'public', 'data', 'staff_bookings'), payload);
+            const { db, firestoreMod } = await firebaseModules;
+            return firestoreMod.addDoc(firestoreMod.collection(db, 'bookings'), payload);
         };
     </script>
 </body>
