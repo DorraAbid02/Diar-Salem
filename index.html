@@ -1082,9 +1082,6 @@
                                 <option value="2">2</option>
                                 <option value="3">3</option>
                                 <option value="4" selected>4</option>
-                                <option value="5">5</option>
-                                <option value="6">6</option>
-                                <option value="6+">6+</option>
                             </select>
                             <i class="fas fa-chevron-down text-[10px] text-white/55 pointer-events-none absolute right-3 bottom-4 rtl:right-auto rtl:left-3"></i>
                         </div>
@@ -1400,6 +1397,7 @@
                     booking_btn: 'Envoyer la demande',
                     booking_invalid_dates: "La date de départ doit être postérieure à la date d'arrivée.",
                     booking_need_email: 'Veuillez saisir votre adresse email pour être contacté par Email.',
+                    booking_guest_limit: 'Chaque villa peut accueillir au maximum 4 voyageurs.',
                     booking_save_error: "Votre demande n'a pas pu être envoyée. Vérifiez votre connexion et réessayez.",
                     booking_done_title: 'Votre demande est enregistrée !',
                     booking_done_wa: 'Tout est prêt ! Veuillez patienter : notre agent vous contactera très prochainement sur WhatsApp au {contact} pour confirmer tous les détails de votre séjour.',
@@ -1532,6 +1530,7 @@
                     booking_btn: 'Send Request',
                     booking_invalid_dates: 'Check-out date must be after the check-in date.',
                     booking_need_email: 'Please enter your email address to be contacted via Email.',
+                    booking_guest_limit: 'Each villa can accommodate up to 4 guests.',
                     booking_save_error: 'Your request could not be sent. Check your connection and try again.',
                     booking_done_title: "You're all set!",
                     booking_done_wa: 'Your request has been received. Please wait for our agent to contact you via WhatsApp at {contact} to confirm all details of your stay.',
@@ -1664,6 +1663,7 @@
                     booking_btn: 'إرسال الطلب',
                     booking_invalid_dates: 'يجب أن يكون تاريخ المغادرة بعد تاريخ الوصول.',
                     booking_need_email: 'يرجى إدخال بريدكم الإلكتروني للتواصل عبر البريد.',
+                    booking_guest_limit: 'يمكن لكل فيلا استيعاب 4 ضيوف كحد أقصى.',
                     booking_save_error: 'تعذر إرسال طلبك. تحقق من اتصالك بالإنترنت ثم حاول مجدداً.',
                     booking_done_title: 'تم إرسال طلبك بنجاح!',
                     booking_done_wa: 'كل شيء جاهز! يرجى الانتظار، سيتواصل معك وكيل ديار سالم قريباً عبر واتساب على الرقم {contact} لتأكيد كافة تفاصيل إقامتك.',
@@ -2193,6 +2193,15 @@
                         return;
                     }
 
+                    const guestCount = Number(guests);
+                    if (!Number.isInteger(guestCount) || guestCount < 1 || guestCount > 4) {
+                        if (bookingNotice) {
+                            bookingNotice.textContent = dict.booking_guest_limit || 'Each villa can accommodate up to 4 guests.';
+                            bookingNotice.classList.remove('hidden');
+                        }
+                        return;
+                    }
+
                     const payload = {
                         clientName: clientName,
                         phone: phone,
@@ -2200,7 +2209,7 @@
                         contactMethod: contactMethod,
                         checkIn: checkin,
                         checkOut: checkout,
-                        guests: Number(guests) || 4,
+                        guests: guestCount,
                         notes: notes,
                         source: 'Site Web',
                         agentId: 'diar-salem-web',
